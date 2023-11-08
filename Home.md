@@ -1,7 +1,5 @@
 Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki!
 
-[Dr. Faris Serdar TAŞEL](http://www.cankaya.edu.tr/arama/cv_en/LecturerFarisSerdarTA%C5%9EEL.html)
-
 ## Group Members:
      * (201911009) Ahmet Berkay ASLAN 
      * (201911007) Ahmet Emin ALTINTOP
