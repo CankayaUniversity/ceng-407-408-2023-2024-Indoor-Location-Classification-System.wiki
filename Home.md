@@ -1,11 +1,11 @@
 Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki!
 
 ## Group Members:
-     * (201911009) Ahmet Berkay ASLAN 
-     * (201911007) Ahmet Emin ALTINTOP
-     * (201911031) Ata Emir KAHRAMAN
-     * (201811292) Süleyman Serdar ERDEMİR
-     * (201911042) Melih NASLI
+     (201911009) Ahmet Berkay ASLAN 
+     (201911007) Ahmet Emin ALTINTOP
+     (201911031) Ata Emir KAHRAMAN
+     (201811292) Süleyman Serdar ERDEMİR
+     (201911042) Melih NASLI
 
 ## [Work Plan](https://docs.google.com/spreadsheets/d/1w89mZFVFI3kF5_BpszBdU2u46QBUegD1G3BTRzr11Mw/edit#gid=0)
 ***
