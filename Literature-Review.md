@@ -1,9 +1,9 @@
 # Introduction
 # Abstract
-###  Introduction to Indoor Location
-###       Image Processing
-###       Python Libraries 
-###       Methods of Photo Tagging
+##  Introduction to Indoor Location
+##       Image Processing
+##       Python Libraries 
+##       Methods of Photo Tagging
 Photo tagging is a crucial tool for organizing and managing digital images. This process involves adding meaningful tags to each photo, defining their contents and features.
 ### 1.Using File Name
     Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
@@ -40,8 +40,8 @@ Photo tagging is a crucial tool for organizing and managing digital images. This
     a large data set, thus facilitating accurate indoor location tagging. Thanks to the scalable structure of PostgreSQL, it can maintain performance as 
     the project grows and more photos are added. This ensures the long-term sustainability of the project.
 
-###       Algorithms
-###       Apply Machine Learning to Mobile
+##       Algorithms
+##       Apply Machine Learning to Mobile
      
  Indoor Location Project is an artificial intelligence application that does not predict location by image analysis and will run on mobile.  However, training machine learning models for mobile applications can be challenging due to limitations of device resources, data availability and user privacy. In this literature review you will learn about some of the most effective ways to train machine learning models for mobile applications, such as using cloud services, fused learning, on-device learning and transfer learning.
 
@@ -135,5 +135,5 @@ The fourth way to train machine learning models for mobile applications is to us
 * Loss of Task Specific Information: Transferred knowledge may not capture subtle task-specific nuances and some information may be lost during transfer, especially if the source task is significantly different from the target task.
 * Lack of Understanding: Transfer learning can significantly improve performance, but it does not improve understanding of the underlying problem, because the model's decisions are based on learnt patterns and not explicit rules.
 
-###       Train - Testing Research  Phases
-###       Conclusion of Literature Review
+##       Train - Testing Research  Phases
+##       Conclusion of Literature Review
