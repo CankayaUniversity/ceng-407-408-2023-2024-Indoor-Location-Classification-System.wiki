@@ -20,6 +20,7 @@ Photo tagging is a crucial tool for organizing and managing digital images. This
             used to use the SQLite database in Python. 
           - Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table 
             using the SQLite BLOB data type in Python and retrieving this data.
+          -[LİNK](https://www.geeksforgeeks.org/how-to-insert-image-in-sqlite-using-python/)
        * 2. MySQL 
           - Usage Purposes: A relational database that meets larger data storage needs. 
           - Libraries and Tools: “MySQL Connector” can be used to use the MySQL database in Python. 
@@ -30,6 +31,7 @@ Photo tagging is a crucial tool for organizing and managing digital images. This
           - Libraries and Tools: The “psycopg2” library can be used to use the PostgreSQL database in Python. 
           - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to 
             SQL and adds a series of functions to process images and extract features.
+          -[LİNK](https://github.com/drotiro/postpic)
 ### 3.Using a Spreadsheet
     Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated 
     location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
