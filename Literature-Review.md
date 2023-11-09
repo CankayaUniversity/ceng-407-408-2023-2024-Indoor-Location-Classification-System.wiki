@@ -176,4 +176,15 @@ CNNs can learn visual hierarchy through convolution operations. These features a
 ### 2.5 SIFT (Scale Invariant Feature Transform) and kNN ( K-Nearest Neighbors)
 * SIFT is an algorithm used to extract features that are robust to scale change. It finds salient points in the scene and extracts feature vectors specific to these points. These feature vectors are resilient to scale, rotation, and illumination changes. Thanks to these features, the SIFT algorithm can match similar features at different image viewing angles and in various conditions. The SIFT algorithm is often used in feature matching and object recognition applications.
 * The kNN algorithm uses most of its nearest neighbors to classify or predict a data point. In the context of scene recognition, it is commonly used to determine the class of a data point using feature vectors of pre-labeled sample images. As a negative feature of kNN algorithm, in large data sets and high-dimensional feature spaces, the computational cost may increase.
+## 3.	Epochs, Iteration and Batch
+* An **‘’epoch’’** is defined as the total number of iterations of the entire training dataset in a single cycle for machine learning model training, where all training data is used simultaneously.
+Another way to express an epoch is the number of cycles a training data set completes around an algorithm. A pass is counted as one when it completes both forward and reverse passes of the data set. The epoch number is considered a hyperparameter and determines how many times the full data set should be processed by the learning algorithm.
+* The total number of **‘’batches’’** required to complete an epoch is called **"iteration"**. The batch number is equal to the total number of iterations for an epoch.
+* Batch size is a hyperparameter that defines the number of samples to run on a given machine learning model before updating the internal model parameters. A batch can be thought of as a for loop that processes one or more examples and makes predictions. These predictions are then compared to the expected output variables at the end of the batch. By comparing two values, the error is calculated and then used to improve the model.
+### 3.1	Differences Between Epoch and Batch Machine Learning
+* _**Epoch**_ is the complete passing through of all the datasets exactly at once. 
+* The _**batch**_ is the dataset that has been divided into smaller parts to be fed into the algorithm.
+* The number of _**epochs**_ can be anything between one and infinity.
+* The _**batch**_ size is always equal to or more than one and equal to or less than the number of samples in the training set.
+
 ##       Conclusion of Literature Review
