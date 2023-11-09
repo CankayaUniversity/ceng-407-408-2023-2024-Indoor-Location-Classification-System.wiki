@@ -3,6 +3,26 @@
 ##  Introduction to Indoor Location
 ##       Image Processing
 ##       Python Libraries 
+## Introduction to Python Libraries
+Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and many more.
+
+1. _OpenCV_, is an open-source library for image processing and computer vision.
+2. _Scikit-learn_, includes many machine learning algorithms such as classification, regression, clustering, and dimension reduction.
+3. _TensorFlow_, is used to build deep learning models and is ideal for applications such as object detection, face recognition, and natural language processing.
+4. _Keras_, is an open-source artificial neural network library and can be used in conjunction with other machine learning libraries like TensorFlow, Theano.
+5. _PyTorch_, is an open-source machine learning library developed by Facebook and is used to build deep learning models similar to TensorFlow.
+6. _Chainer_, is used to build deep learning models.
+7. _Hyperlearn_, is a machine learning library optimized for working with large datasets.
+8. _Pillow_, is used for image processing.
+9. _Scikit-image_, is used for image processing.
+10. _Sci-py_, is used for scientific and technical calculations.
+11. _Mahotas_, is used for image processing and computer vision.
+12. _SimpleITK_, is used for medical(mostly) image processing, analysis and overlapping images.
+13. _pgmagick_, is used for image processing.
+14. _Caffe_, is used to build deep learning models.
+15. _wxPython_, is used to create graphical user interfaces.
+16. _PyQt_, is used to create graphical user interfaces.
+
 ##       Methods of Photo Tagging
 Photo tagging is a crucial tool for organizing and managing digital images. This process involves adding meaningful tags to each photo, defining their contents and features.
 ### 1.Using File Name
