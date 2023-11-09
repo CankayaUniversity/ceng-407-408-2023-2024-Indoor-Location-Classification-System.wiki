@@ -53,7 +53,8 @@ Python includes many libraries that can facilitate our work. These libraries can
 
 A cropped image from the full image:
 
-![messi_face](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/b89cab7c-ac5f-4b39-aee1-b07d0d25f7c1)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/2b7179a4-b49f-49f5-8ffc-4a37ecd3f5d6)
+
 
 
 Result of Algorithm:
