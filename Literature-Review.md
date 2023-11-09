@@ -3,7 +3,8 @@
 ##  Introduction to Indoor Location
 ##       Image Processing
 ##       Python Libraries 
-## Introduction to Python Libraries
+
+1. ## Introduction to Python Libraries
 Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and many more.
 
 1. _OpenCV_, is an open-source library for image processing and computer vision.
