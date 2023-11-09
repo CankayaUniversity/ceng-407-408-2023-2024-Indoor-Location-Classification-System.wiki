@@ -2,6 +2,7 @@
 # Abstract
 ##  Introduction to Indoor Location
 ##       Image Processing
+***
 ##       Python Libraries 
 ### 1. Introduction to Python Libraries
 Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and many more.
@@ -22,6 +23,49 @@ Python includes many libraries that can facilitate our work. These libraries can
 14. **_Caffe_**, is used to build deep learning models.
 15. **_wxPython_**, is used to create graphical user interfaces.
 16. **_PyQt_**, is used to create graphical user interfaces.
+
+> Mobile app libraries will be added. (Kİvy, BeeWare, Django)
+
+### 2. Sample Functions
+
+1. OpenCV: The `cv2.imread()` function is used to read an image. The `cv2.cvtColor()` function is used to change the color space of an image. The `cv2.matchTemplate()` function is used to search for a template in an image. The `cv2.Canny()` function is used to detect edges in an image.
+2. Scikit-learn: The `train_test_split()` function is used to split the data into training and test sets. The `KMeans()` function is used for clustering.
+3. TensorFlow: The `tf.keras.models.Sequential()` function is used to create a sequential model. The `tf.keras.layers.Dense()` function is used to add a fully connected layer.
+4. Keras: The `keras.models.Sequential()` function is used to create a sequential model. The `keras.layers.Dense()` function is used to add a fully connected layer. The `keras.preprocessing.image.ImageDataGenerator()` class is used for image data augmentation. The `keras.callbacks.ModelCheckpoint()` class is used to save model weights during training.
+5. PyTorch: The `torch.nn.Module` class is used to create a customized deep learning model. The `torch.nn.Linear()` function is used to add a fully connected layer. The `torch.utils.data.DataLoader()` class is used for data loading and preprocessing. The `torch.optim.SGD()` class is used to implement the stochastic gradient descent optimization algorithm.
+6. Chainer: The `chainer.datasets.get_mnist()` function is used to download the MNIST dataset. The `chainer.training.Trainer()` class is used to create a training loop. The `chainer.optimizers.Adam()` class is used to implement the Adam optimization algorithm. The `chainer.datasets.get_cifar10()` function is used to download the CIFAR-10 dataset.
+7. Hyperlearn: The `hyperlearn.FastSVM()` class is used to create a fast support vector machine model. The `hyperlearn.FastPCA()` class is used to create a fast PCA (Principal Component Analysis) model. The `hyperlearn.FastTSNE()` class is used to create a fast t-SNE (t-Distributed Stochastic Neighbor Embedding) model.
+8. Pillow: The `Image.open()` function is used to read an image. The `Image.resize()` function is used to change the size of an image. The `Image.rotate()` function is used to rotate an image.
+9. Scikit-image: The `skimage.io.imread()` function is used to read an image. The `skimage.filters.sobel()` function is used to detect edges in an image. The `skimage.color.rgb2gray()` function is used to convert an image to grayscale.
+10. Sci-py: The `scipy.optimize.minimize()` function is used to minimize a function. The `scipy.integrate.quad()` function is used to calculate the integral of a function over a certain range. The `scipy.stats.norm()` class provides normal distribution functions.
+11. Mahotas: The `mahotas.morph.hitmiss()` function is used to detect a specific structure in an image. The `mahotas.segmentation.watershed()` function is used to segment an image. The `mahotas.features.haralick()` function is used to calculate the Haralick texture features of an image. The `mahotas.thresholding.otsu()` function is used to calculate the Otsu threshold for an image.
+12. SimpleITK: The `sitk.ReadImage()` function is used to read an image. The `sitk.SmoothingRecursiveGaussianImageFilter()` class is used to smooth an image. The `sitk.CastImageFilter()` class is used to change the data type of an image.
+13. pgmagick: The `pgmagick.Image().scale()` function is used to scale the size of an image. The `pgmagick.Geometry()` class is used to specify the size and position of an image. The `pgmagick.Draw()` class is used to draw on an image. The `pgmagick.Color()` class is used to create a color.
+14. Caffe: The `caffe.Net()` function is used to create a deep learning model. The `caffe.Solver()` class is used to train a deep learning model. The `caffe.io.load_image()` function is used to read an image.
+15. wxPython: The `wx.App()` function is used to create an application. The `wx.Frame()` class is used to create a window. The `wx.Panel()` class is used to create a panel within a window. The `wx.Menu()` class is used to create a menu. The `wx.MessageBox()` function is used to display a message box. The `wx.TextCtrl()` class is used to create a text input box. The `wx.CheckBox()` class is used to create a checkbox.
+16. PyQt: The `QApplication()` function is used to create an application. The `QMainWindow()` class is used to create a main window. The `QPushButton()` class is used to create a button. The `QLabel()` class is used to create a label. The `QLineEdit()` class is used to create a text input field. The `QComboBox()` class is used to create a dropdown list box. The `QSlider()` class is used to create a slider.
+
+> Mobile app libraries will be added. (Kİvy, BeeWare, Django)
+
+### 3. Some Function Applications
+### 3.1 OpenCV
+[OpenCV Template Matching](https://docs.opencv.org/3.4/d4/dc6/tutorial_py_template_matching.html)
+
+A cropped image from the full image:
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/cd5ade69-79fc-4f13-aff6-a6e07b05c352)
+
+Result of Algorithm:
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/f11480e3-7525-4009-b172-efdffc11eed7)
+
+Another Algorithm's Result For Mario's Coins:
+
+![res_mario](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/4f2e64ca-bb0d-45f2-a895-0e9f397f0e08)
+
+
+
+***
 
 ##       Methods of Photo Tagging
 Photo tagging is a crucial tool for organizing and managing digital images. This process involves adding meaningful tags to each photo, defining their contents and features.
