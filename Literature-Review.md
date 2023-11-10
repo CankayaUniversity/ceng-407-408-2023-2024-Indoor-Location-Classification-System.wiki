@@ -72,41 +72,33 @@ Another Algorithm's Result For Mario's Coins:
 ##       Methods of Photo Tagging
 Photo tagging is a crucial tool for organizing and managing digital images. This process involves adding meaningful tags to each photo, defining their contents and features.
 ### 1.Using File Name
-    Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
-    photo’s content, date, or other specific information. This method requires meaningful and consistent organization of file names. For example, a 
-    photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name provides information about the date and location where the photo was taken.
+Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
+photo’s content, date, or other specific information. This method requires meaningful and consistent organization of file names. For example, a 
+photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name provides information about the date and location where the photo was taken.
 ### 2.Using a Database
 ###   2.1 Usage
       The process of using a database to store and associate photo data begins by assigning a unique identity (ID) to each photo. These identities 
       are stored in the database table and associated with other metadata for each photo.
-###   2.2 Types of Databases and Details
-       * 1. SQLite 
-          - Usage Purposes: A lightweight and local database suitable for small projects.
-          - Libraries and Tools: The “sqlite3” library can be 
-            used to use the SQLite database in Python. 
-          - Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table 
-            using the SQLite BLOB data type in Python and retrieving this data.
-          -[LİNK](https://www.geeksforgeeks.org/how-to-insert-image-in-sqlite-using-python/)
-       * 2. MySQL 
-          - Usage Purposes: A relational database that meets larger data storage needs. 
-          - Libraries and Tools: “MySQL Connector” can be used to use the MySQL database in Python. 
-          - Image Processing Project: There is no specific image processing project implemented with MySQL. However, 
-            in general, MySQL is used to manage and analyze large data sets, which can be used in image processing applications.
-       * 3. PostgreSQL 
-          - Usage Purposes: A scalable and extremely powerful relational database. 
-          - Libraries and Tools: The “psycopg2” library can be used to use the PostgreSQL database in Python. 
-          - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to 
-            SQL and adds a series of functions to process images and extract features.
-          -[LİNK](https://github.com/drotiro/postpic)
+###2.2 Types of Databases and Details
+* 1. SQLite 
+* Usage Purposes: A lightweight and local database suitable for small projects.
+* Libraries and Tools: The “sqlite3” library can be used to use the SQLite database in Python. 
+* Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
+-[LİNK](https://www.geeksforgeeks.org/how-to-insert-image-in-sqlite-using-python/)
+* 2. MySQL 
+- Usage Purposes: A relational database that meets larger data storage needs. 
+- Libraries and Tools: “MySQL Connector” can be used to use the MySQL database in Python. 
+- Image Processing Project: There is no specific image processing project implemented with MySQL. However, in general, MySQL is used to manage and analyze large data sets, which can be used in image processing applications.
+* 3. PostgreSQL 
+- Usage Purposes: A scalable and extremely powerful relational database. 
+- Libraries and Tools: The “psycopg2” library can be used to use the PostgreSQL database in Python. 
+- Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
+-[LİNK](https://github.com/drotiro/postpic)
 ### 3.Using a Spreadsheet
-    Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated 
-    location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
+
+Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
 ### Conclusion
-    In this project, the PostgreSQL database was chosen to effectively implement photo tagging methods and determine the locations where users take 
-    photos. The reasons for choosing PostgreSQL include its ability to respond to the project’s requirements and scalability needs, and the relational 
-    database structure’s ability to meet the project’s data management requirements. This choice allows for effective storage, querying, and updating of 
-    a large data set, thus facilitating accurate indoor location tagging. Thanks to the scalable structure of PostgreSQL, it can maintain performance as 
-    the project grows and more photos are added. This ensures the long-term sustainability of the project.
+In this project, the PostgreSQL database was chosen to effectively implement photo tagging methods and determine the locations where users take photos. The reasons for choosing PostgreSQL include its ability to respond to the project’s requirements and scalability needs, and the relational database structure’s ability to meet the project’s data management requirements. This choice allows for effective storage, querying, and updating of a large data set, thus facilitating accurate indoor location tagging. Thanks to the scalable structure of PostgreSQL, it can maintain performance as the project grows and more photos are added. This ensures the long-term sustainability of the project.
 
 ##       Algorithms
 Many algorithms can be used for indoor scene recognition, but deep learning models work particularly well. several methods and algorithms:
