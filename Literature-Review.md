@@ -1,7 +1,6 @@
 # Introduction
 # Abstract
-##  Introduction to Indoor Location
-##       Image Processing
+
 ***
 ##       Python Libraries 
 ### 1. Introduction to Python Libraries
