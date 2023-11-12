@@ -77,7 +77,8 @@ photo’s content, date, or other specific information. This method requires mea
 photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name provides information about the date and location where the photo was taken.
 ### 2.Using a Database
 ###   2.1 Usage
-      The process of using a database to store and associate photo data begins by assigning a unique identity (ID) to each photo. These identities 
+     
+ The process of using a database to store and associate photo data begins by assigning a unique identity (ID) to each photo. These identities 
       are stored in the database table and associated with other metadata for each photo.
 ###2.2 Types of Databases and Details
 * 1. SQLite 
