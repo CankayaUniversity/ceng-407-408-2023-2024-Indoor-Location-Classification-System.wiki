@@ -1,6 +1,5 @@
 # 1. Introduction
-
-***
+Nowadays, with the widespread use of mobile devices, the integration of advanced technologies into our daily lives has become increasingly important. Among these technologies, image recognition is a notable field that promises innovative solutions to address various challenges. One of these challenges is improving the user experience indoors, where traditional GPS-based location services face their limitations. The goal of this project is to redefine indoor navigation by leveraging the power of image recognition techniques to classify the location of images taken indoors. By combining machine learning techniques, particularly those based on computer vision, it aims to provide users with real-time information about exactly where they are in each building.Unlike outdoors, where GPS signals are not dominant, indoor navigation requires exact details. Interior spaces with complex layouts and diverse functions can pose problems for mainstream geolocation applications. This project aims to provide users with an improved and contextually appropriate indoor positioning system by addressing the inherent limitations of GPS indoors.
 
 # 2. Abstract
 
