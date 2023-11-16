@@ -110,11 +110,11 @@ Many algorithms can be used for indoor scene recognition, but deep learning mode
    * **Ensemble Learning:** Merge several models to achieve better results. The predictions of several models can be combined using ensemble techniques like bagging or boosting.
    * **3D Convolutional Networks:** 3D convolutional networks can be useful for capturing spatiotemporal features in indoor scenes if your data contains depth information or image sequences (such as video).
 
-_When selecting an algorithm, take the size of your dataset, the intricacy of the scenes, and the available computational resources into account. Improved performance may result from trying various strategies and honing the selected model on your particular dataset._
+When selecting an algorithm, take the size of your dataset, the intricacy of the scenes, and the available computational resources into account. Improved performance may result from trying various strategies and honing the selected model on your particular dataset.
 
 **Convolutional Neural Networks (CNNs):** One type of deep learning model called Convolutional Neural Networks (CNNs) is intended to process structured grid data, like images. They showed exceptional efficacy in a range of computer vision tasks, such as object detection, scene recognition, and image classification.
 
-_The following are some essential characteristics and concepts of CNNs:_
+The following are some essential characteristics and concepts of CNNs:
 
 * **Pooling Layers:** The learned features become more translation- and scale-invariant when the pooling layers downsample the input volume's spatial dimensions, which lowers the network's processing load.
 
@@ -138,7 +138,7 @@ _The following are some essential characteristics and concepts of CNNs:_
 
 * **Loss Functions:** The choice of a loss function depends on the task (e.g., categorical crossentropy for classification). It quantifies how well the model is performing and is used during the training process to adjust the model's parameters.
 
-_CNNs have been essential in advancing the field of computer vision and are used in a variety of applications ranging from image recognition to medical image analysis._
+CNNs have been essential in advancing the field of computer vision and are used in a variety of applications ranging from image recognition to medical image analysis.
 
 
 ***
