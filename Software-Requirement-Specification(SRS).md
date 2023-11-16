@@ -1,4 +1,4 @@
-### 1. Introduction  
+### 1. INTRODUCTION  
 
 
 1.1. Purpose 
@@ -39,7 +39,7 @@ The scope of our project is to assist users in determining their locations indoo
 •	Photo Analysis: The process of extracting and classifying features from photos using image processing techniques.
 
 
-### 2. General Description 
+### 2. OVERALL DESCRIPTION 
 
 2.1. Product Perspective
  
