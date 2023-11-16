@@ -73,7 +73,7 @@ Photo tagging is a crucial tool for organizing and managing digital images. This
 ### 1.Using File Name
 Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
 photo’s content, date, or other specific information. This method requires meaningful and consistent organization of file names. For example, a 
-photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name provides information about the date and location where the photo was taken.
+photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides information about the date and location where the photo was taken.
 ### 2.Using a Database
 ###   2.1 Usage
      
@@ -81,17 +81,14 @@ photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name p
       are stored in the database table and associated with other metadata for each photo.
 ###2.2 Types of Databases and Details
 * 1. SQLite 
-* Usage Purposes: A lightweight and local database suitable for small projects.
-* Libraries and Tools: The “sqlite3” library can be used to use the SQLite database in Python. 
+* Usage Purposes: A lightweight and local database suitable for small projects. 
 * Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
 
 * 2. MySQL 
-- Usage Purposes: A relational database that meets larger data storage needs. 
-- Libraries and Tools: “MySQL Connector” can be used to use the MySQL database in Python. 
+- Usage Purposes: A relational database that meets larger data storage needs.  
 - Image Processing Project: There is no specific image processing project implemented with MySQL. However, in general, MySQL is used to manage and analyze large data sets, which can be used in image processing applications.
 * 3. PostgreSQL 
-- Usage Purposes: A scalable and extremely powerful relational database. 
-- Libraries and Tools: The “psycopg2” library can be used to use the PostgreSQL database in Python. 
+- Usage Purposes: A scalable and extremely powerful relational database.  
 - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
 
 ### 3.Using a Spreadsheet
