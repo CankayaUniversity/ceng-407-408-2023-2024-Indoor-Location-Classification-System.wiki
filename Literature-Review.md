@@ -1,9 +1,9 @@
-# Introduction
-# Abstract
+# 1. Introduction
+# 2. Abstract
 
 ***
-##       Python Libraries 
-### 1. Introduction to Python Libraries
+##      3. Python Libraries 
+### 3.1. Introduction to Python Libraries
 Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and many more.
 
 1. **_OpenCV_**, is an open-source library for image processing and computer vision.
@@ -23,9 +23,8 @@ Python includes many libraries that can facilitate our work. These libraries can
 15. **_wxPython_**, is used to create graphical user interfaces.
 16. **_PyQt_**, is used to create graphical user interfaces.
 
-> Mobile app libraries will be added. (Kİvy, BeeWare, Django)
 
-### 2. Sample Functions
+### 3.2. Sample Functions
 
 1. OpenCV: The `cv2.imread()` function is used to read an image. The `cv2.cvtColor()` function is used to change the color space of an image. The `cv2.matchTemplate()` function is used to search for a template in an image. The `cv2.Canny()` function is used to detect edges in an image.
 2. Scikit-learn: The `train_test_split()` function is used to split the data into training and test sets. The `KMeans()` function is used for clustering.
@@ -44,42 +43,24 @@ Python includes many libraries that can facilitate our work. These libraries can
 15. wxPython: The `wx.App()` function is used to create an application. The `wx.Frame()` class is used to create a window. The `wx.Panel()` class is used to create a panel within a window. The `wx.Menu()` class is used to create a menu. The `wx.MessageBox()` function is used to display a message box. The `wx.TextCtrl()` class is used to create a text input box. The `wx.CheckBox()` class is used to create a checkbox.
 16. PyQt: The `QApplication()` function is used to create an application. The `QMainWindow()` class is used to create a main window. The `QPushButton()` class is used to create a button. The `QLabel()` class is used to create a label. The `QLineEdit()` class is used to create a text input field. The `QComboBox()` class is used to create a dropdown list box. The `QSlider()` class is used to create a slider.
 
-> Mobile app libraries will be added. (Kİvy, BeeWare, Django)
 
-### 3. Some Function Applications
-### 3.1 OpenCV
-[OpenCV Template Matching](https://docs.opencv.org/3.4/d4/dc6/tutorial_py_template_matching.html)
-
-A cropped image from the full image:
-
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/2b7179a4-b49f-49f5-8ffc-4a37ecd3f5d6)
-
-
-
-Result of Algorithm:
-
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/f11480e3-7525-4009-b172-efdffc11eed7)
-
-Another Algorithm's Result For Mario's Coins:
-
-![res_mario](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/4f2e64ca-bb0d-45f2-a895-0e9f397f0e08)
 
 
 
 ***
 
-##       Methods of Photo Tagging
+##      4. Methods of Photo Tagging
 Photo tagging is a crucial tool for organizing and managing digital images. This process involves adding meaningful tags to each photo, defining their contents and features.
-### 1.Using File Name
+### 4.1. Using File Name
 Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
 photo’s content, date, or other specific information. This method requires meaningful and consistent organization of file names. For example, a 
 photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides information about the date and location where the photo was taken.
-### 2.Using a Database
-###   2.1 Usage
+### 4.2. Using a Database
+###   4.2.1 Usage
      
  The process of using a database to store and associate photo data begins by assigning a unique identity (ID) to each photo. These identities 
       are stored in the database table and associated with other metadata for each photo.
-### 2.2 Types of Databases and Details
+### 4.2.2 Types of Databases and Details
  1. SQLite 
 - Usage Purposes: A lightweight and local database suitable for small projects. 
 - Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
@@ -91,46 +72,46 @@ photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides in
 - Usage Purposes: A scalable and extremely powerful relational database.  
 - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
 
-### 3.Using a Spreadsheet
+### 4.3.Using a Spreadsheet
 Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
 
-#       Train - Testing Research  Phases
-## 1.	Data Collection and Preparation 
+#     5. Train - Testing Research  Phases
+## 5.1.	Data Collection and Preparation 
    Data preparation and collection play a fundamental role in the classification of interior parts, and it is important to study the available information in the literature and employ good practices. Many studies highlight the importance of a good dataset in improving the performance of machine learning algorithms. A rigorous data collection process not only collects a variety of indoor images, but also ensures that each image is accurately tagged with location information. This careful labeling provides the ground truth necessary to effectively train machine learning models. In the context of data preparation, it is important to address challenges such as data cleansing, ensuring labeling consistency, and managing imbalances in the dataset. Existing literature provides information on effective preprocessing techniques such as image normalization and boosting, which increases the robustness of the dataset and improves the generalization capabilities of machine learning models.
-### 1.1	Data Cleansing
+### 5.1.1	Data Cleansing
    The data cleaning process aims to correct or eliminate errors, omissions, and anomalies in the collected data set. This stage is vital to ensure accurate learning of the model and the reliability of the results by increasing its generalization ability. There are various approaches to developing and optimizing data cleaning strategies. These approaches include different methodologies such as statistical methods, machine learning-based techniques, and manual inspection. An important issue to consider during the data cleaning process is that the cleaning processes do not negatively affect the learning capacity of the model and do not cause loss of accuracy.
-### 1.2	Data Standardization and Scaling
+### 5.1.2	Data Standardization and Scaling
 Data standardization and scaling play a significant role in machine learning and statistical analysis projects because these methods ensure that different features in datasets are comparable and consistent with each other. Standardization ensures accurate results during the training process of the model by aligning measurement units and distributions with the same unit and scale. Scaling helps optimize the model by compressing or transforming feature values into a certain range. These methods increase the generalization ability of the model, reducing the risk of overfitting and ensuring consistency in feature engineering processes, so projects achieve more reliable and robust results.
-### 1.3	Data Splitting
+### 5.1.3	Data Splitting
 It is a critical strategy that manages the training, validation, and testing phases of the model.  It reveals that the successful implementation of this strategy is important in determining the overall performance of the project and its ability to generalize. Using training data in learning the features of the model, validation data in hyperparameter tuning and overfitting control, and testing data in general performance evaluation provides an effective way to increase the success of the project.
-## 2.	Model Types and Architecture
+## 5.2.	Model Types and Architecture
 The importance of model types in scene recognition projects varies depending on the goals of the project, the amount of available data, computational resources, and the characteristics of the scene recognition problem. Choosing the right model type is a critical decision for the success of the project, and best results are often achieved with a combination of these models. The success of scene recognition projects is considered to depend on selecting the model considering the project's characteristics, adopting a learning strategy suitable for the available data amount, and efficiently utilizing computational resources. Using the model that we obtained the best results from by testing the models on the project will give positive results in terms of the performance of the project. 
-### 2.1 Convolutional Neural Networks (CNN)
+### 5.2.1 Convolutional Neural Networks (CNN)
 * Convolutional Neural Network (CNN or convnet) is a subset in the field of machine learning. It is one of several types of artificial neural networks used for different applications and data types. A CNN is a type of network architecture for deep learning algorithms, used primarily in tasks involving image recognition and pixel data processing. 
 CNNs can learn visual hierarchy through convolution operations. These features allow for more effective extraction of objects, patterns, and features within the scene.
-### 2.2 Residual Networks (ResNet)
+### 5.2.2 Residual Networks (ResNet)
 * A Residual Neural Network (ResNet for short) is a deep learning model in which weight layers learn residual functions based on layer inputs. Having skip connections, ResNet performs identity mappings and adds these outputs to the layer outputs. ResNet architecture improves the performance of deep neural networks by making them easier to train. This is important to better understand and learn complex scenes.
-### 2.3 Recurrent Neural Networks (RNN) and Long Short-Term Memory Networks (LSTM)
+### 5.2.3 Recurrent Neural Networks (RNN) and Long Short-Term Memory Networks (LSTM)
 * Recurrent Neural Networks (RNN) are a type of neural network used to process time series data and sequential information. RNNs can model dependencies over time by storing information from previous steps in their memory and using it together with current input.
 	* Long Short-Term Memory Networks (LSTM) are a type of RNNs developed to increase their ability to model long-term dependencies over time. LSTMs can learn long-term dependencies more effectively, overcoming the problems in RNNs, especially thanks to their long-term memory and ability to store information.
-### 2.4 Densely Connected Convolutional Networks (DenseNet)
+### 5.2.4 Densely Connected Convolutional Networks (DenseNet)
 * DenseNet design is based on a simple and basic principle. DenseNet's architecture consists of transition layers and dense blocks. Each convolution layer in a dense block is connected to every other layer in the block. This is accomplished by connecting the output of each layer to the input of the next layer, creating a shortcut connection. Transition layers allow the network to grow effectively by reducing the size of feature maps between dense blocks.
-### 2.5 SIFT (Scale Invariant Feature Transform) and kNN ( K-Nearest Neighbors)
+### 5.2.5 SIFT (Scale Invariant Feature Transform) and kNN ( K-Nearest Neighbors)
 * SIFT is an algorithm used to extract features that are robust to scale change. It finds salient points in the scene and extracts feature vectors specific to these points. These feature vectors are resilient to scale, rotation, and illumination changes. Thanks to these features, the SIFT algorithm can match similar features at different image viewing angles and in various conditions. The SIFT algorithm is often used in feature matching and object recognition applications.
 * The kNN algorithm uses most of its nearest neighbors to classify or predict a data point. In the context of scene recognition, it is commonly used to determine the class of a data point using feature vectors of pre-labeled sample images. As a negative feature of kNN algorithm, in large data sets and high-dimensional feature spaces, the computational cost may increase.
-## 3.	Epochs, Iteration and Batch
+## 5.3.	Epochs, Iteration and Batch
 * An **‘’epoch’’** is defined as the total number of iterations of the entire training dataset in a single cycle for machine learning model training, where all training data is used simultaneously.
 Another way to express an epoch is the number of cycles a training data set completes around an algorithm. A pass is counted as one when it completes both forward and reverse passes of the data set. The epoch number is considered a hyperparameter and determines how many times the full data set should be processed by the learning algorithm.
 * The total number of **‘’batches’’** required to complete an epoch is called **"iteration"**. The batch number is equal to the total number of iterations for an epoch.
 * Batch size is a hyperparameter that defines the number of samples to run on a given machine learning model before updating the internal model parameters. A batch can be thought of as a for loop that processes one or more examples and makes predictions. These predictions are then compared to the expected output variables at the end of the batch. By comparing two values, the error is calculated and then used to improve the model.
-### 3.1	Differences Between Epoch and Batch Machine Learning
+### 5.3.1	Differences Between Epoch and Batch Machine Learning
 * _**Epoch**_ is the complete passing through of all the datasets exactly at once. 
 * The _**batch**_ is the dataset that has been divided into smaller parts to be fed into the algorithm.
 * The number of _**epochs**_ can be anything between one and infinity.
 * The _**batch**_ size is always equal to or more than one and equal to or less than the number of samples in the training set.
 
 
-##       Algorithms
+##      6. Algorithms
 Many algorithms can be used for indoor scene recognition, but deep learning models work particularly well. several methods and algorithms:
    * **Convolutional Neural Networks (CNNs):** CNNs are frequently utilized for scene recognition tasks, particularly for pre-trained models such as VGG, ResNet, or Inception. You can use the knowledge you've gained from working with massive datasets like ImageNet with transfer learning.
    * **Recurrent Neural Networks (RNNs):** RNNs are useful for capturing dependencies over time in sequential data in indoor scenes. Networks with Long Short-Term Memory (LSTM) are a popular option.
@@ -175,13 +156,13 @@ _CNNs have been essential in advancing the field of computer vision and are used
 
 
 
-##       Apply Machine Learning to Mobile
+##     7.  Apply Machine Learning to Mobile
      
  Indoor Location Project is an artificial intelligence application that does not predict location by image analysis and will run on mobile.  However, training machine learning models for mobile applications can be challenging due to limitations of device resources, data availability and user privacy. In this literature review you will learn about some of the most effective ways to train machine learning models for mobile applications, such as using cloud services, fused learning, on-device learning and transfer learning.
 
 Training in the Cloud includes two main options: General Purpose Cloud Computing and Hosted Machine Learning.
 
-**General Purpose Cloud Computing:**
+** 7.1. General Purpose Cloud Computing:**
 
 General Purpose Cloud Computing is the process of renting one or more computers in someone else's data centre. What you do on these rented computers is entirely up to you. To train your model, you allow these cloud computers to access your training data and you can run your preferred training software on them. When you complete the training, you download the parameters that the model has learnt and delete the process instance. This method ensures that you only pay for the processing time used to train the model. As a result, you can access a trained model anywhere you want.
 
@@ -197,7 +178,7 @@ General Purpose Cloud Computing is the process of renting one or more computers 
 * Knowledge requirement: Training the model is entirely your responsibility. If you do not have sufficient knowledge of machine learning, you may need to hire an expert.
 * Uploading training data: Since you will have to upload your training data to the cloud service, you will have to pay not only for processing times but also for storage.
 
-**Hosted Machine Learning:**
+** 7.2. Hosted Machine Learning:**
 
 One way to train machine learning models for mobile applications is to use cloud services such as Google Cloud AI Platform, Amazon SageMaker or Microsoft Azure Machine Learning. These cloud services offer scalable and flexible computing resources, data storage, and machine learning tools that can handle complex and large-scale training tasks.
 You can upload your data to these services, select a pre-built or custom machine learning model, configure training parameters, and monitor the progress and performance of your model. Once your model is trained, you can deploy it to your mobile application through APIs or SDKs.
@@ -213,7 +194,7 @@ You can upload your data to these services, select a pre-built or custom machine
 * Limited model options: Services like Amazon Machine Learning may only support certain types of models, which can limit flexibility.
 * Broad ecosystem requirement: Large companies have a variety of cloud services and ecosystems, so you may also need access to additional services and storage services.
 
-**Federated Learning:**
+** 7.3. Federated Learning:**
 
 Another way to train machine learning models for mobile applications is to use unified learning, a distributed and collaborative approach that allows multiple devices to participate in the training process without sharing their data. Unified learning works by sending a global model to each device, which is updated locally using the device's data. The local updates are then aggregated and applied to the global model in a secure and privacy-preserving manner. Unified learning can reduce the need for centralised data collection, improve the quality and diversity of data, and enable personalised and adaptive models.
 
@@ -234,7 +215,7 @@ Another way to train machine learning models for mobile applications is to use u
 * Joint learning is a relatively new machine learning procedure. Further studies and research are needed to improve its performance.
 * Centralisation : There is still a degree of centralisation in machine learning, where a central model uses the output of other devices to build a new model. Researchers propose to use blockchain unified learning (BlockFL) and other approaches to build unified learning models based on zero trust.
 
-**On-Device Learning:**
+** 7.4. On-Device Learning:**
 
 The third way to train machine learning models for mobile applications is to use on-device learning, a technique that allows devices to train their own models using their own data and resources. On-device learning can provide users with more privacy and control, as well as faster and more responsive models. However, on-device learning may also be limited by the device's battery, memory, processing power and connectivity. On-device learning therefore requires optimising model size, complexity and efficiency, as well as using techniques such as pruning, quantisation and compression. 
 
@@ -251,7 +232,7 @@ The third way to train machine learning models for mobile applications is to use
 * Model Size: On-device ML models must generally be smaller due to the limited storage, memory, computational resources, and power consumption limitations of the appliance. This means that models are generally less powerful.
 * Use Case Scenario: The usefulness of on-device models depends on your use case. More complex and larger models may be less powerful than server-based approaches.
 
-**Transfer Learning:**
+** 7.5. Transfer Learning:**
 
 The fourth way to train machine learning models for mobile applications is to use transfer learning, a method that leverages the knowledge and parameters of a previously trained model for a new task or domain. Transfer learning can save time and resources as well as improve the performance and generalisation of the Amodel. For example, you can use a pre-trained model for image classification, such as ResNet or MobileNet, and fine-tune it for your specific mobile application task, such as face recognition or object detection. Transfer learning can also be combined with other methods such as cloud services, conjoint learning or on-device learning to further enhance model training.
 
@@ -270,7 +251,7 @@ The fourth way to train machine learning models for mobile applications is to us
 * Lack of Understanding: Transfer learning can significantly improve performance, but it does not improve understanding of the underlying problem, because the model's decisions are based on learnt patterns and not explicit rules.
 
 
-##       Conclusion of Literature Review
+##     8.  Conclusion of Literature Review
 
-##       Refences
+##     9.  Refences
 ***
