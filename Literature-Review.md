@@ -162,7 +162,7 @@ _CNNs have been essential in advancing the field of computer vision and are used
 
 Training in the Cloud includes two main options: General Purpose Cloud Computing and Hosted Machine Learning.
 
-** 7.1. General Purpose Cloud Computing:**
+**7.1. General Purpose Cloud Computing:**
 
 General Purpose Cloud Computing is the process of renting one or more computers in someone else's data centre. What you do on these rented computers is entirely up to you. To train your model, you allow these cloud computers to access your training data and you can run your preferred training software on them. When you complete the training, you download the parameters that the model has learnt and delete the process instance. This method ensures that you only pay for the processing time used to train the model. As a result, you can access a trained model anywhere you want.
 
@@ -178,7 +178,7 @@ General Purpose Cloud Computing is the process of renting one or more computers 
 * Knowledge requirement: Training the model is entirely your responsibility. If you do not have sufficient knowledge of machine learning, you may need to hire an expert.
 * Uploading training data: Since you will have to upload your training data to the cloud service, you will have to pay not only for processing times but also for storage.
 
-** 7.2. Hosted Machine Learning:**
+**7.2. Hosted Machine Learning:**
 
 One way to train machine learning models for mobile applications is to use cloud services such as Google Cloud AI Platform, Amazon SageMaker or Microsoft Azure Machine Learning. These cloud services offer scalable and flexible computing resources, data storage, and machine learning tools that can handle complex and large-scale training tasks.
 You can upload your data to these services, select a pre-built or custom machine learning model, configure training parameters, and monitor the progress and performance of your model. Once your model is trained, you can deploy it to your mobile application through APIs or SDKs.
@@ -194,7 +194,7 @@ You can upload your data to these services, select a pre-built or custom machine
 * Limited model options: Services like Amazon Machine Learning may only support certain types of models, which can limit flexibility.
 * Broad ecosystem requirement: Large companies have a variety of cloud services and ecosystems, so you may also need access to additional services and storage services.
 
-** 7.3. Federated Learning:**
+**7.3. Federated Learning:**
 
 Another way to train machine learning models for mobile applications is to use unified learning, a distributed and collaborative approach that allows multiple devices to participate in the training process without sharing their data. Unified learning works by sending a global model to each device, which is updated locally using the device's data. The local updates are then aggregated and applied to the global model in a secure and privacy-preserving manner. Unified learning can reduce the need for centralised data collection, improve the quality and diversity of data, and enable personalised and adaptive models.
 
@@ -215,7 +215,7 @@ Another way to train machine learning models for mobile applications is to use u
 * Joint learning is a relatively new machine learning procedure. Further studies and research are needed to improve its performance.
 * Centralisation : There is still a degree of centralisation in machine learning, where a central model uses the output of other devices to build a new model. Researchers propose to use blockchain unified learning (BlockFL) and other approaches to build unified learning models based on zero trust.
 
-** 7.4. On-Device Learning:**
+**7.4. On-Device Learning:**
 
 The third way to train machine learning models for mobile applications is to use on-device learning, a technique that allows devices to train their own models using their own data and resources. On-device learning can provide users with more privacy and control, as well as faster and more responsive models. However, on-device learning may also be limited by the device's battery, memory, processing power and connectivity. On-device learning therefore requires optimising model size, complexity and efficiency, as well as using techniques such as pruning, quantisation and compression. 
 
@@ -232,7 +232,7 @@ The third way to train machine learning models for mobile applications is to use
 * Model Size: On-device ML models must generally be smaller due to the limited storage, memory, computational resources, and power consumption limitations of the appliance. This means that models are generally less powerful.
 * Use Case Scenario: The usefulness of on-device models depends on your use case. More complex and larger models may be less powerful than server-based approaches.
 
-** 7.5. Transfer Learning:**
+**7.5. Transfer Learning:**
 
 The fourth way to train machine learning models for mobile applications is to use transfer learning, a method that leverages the knowledge and parameters of a previously trained model for a new task or domain. Transfer learning can save time and resources as well as improve the performance and generalisation of the Amodel. For example, you can use a pre-trained model for image classification, such as ResNet or MobileNet, and fine-tune it for your specific mobile application task, such as face recognition or object detection. Transfer learning can also be combined with other methods such as cloud services, conjoint learning or on-device learning to further enhance model training.
 
