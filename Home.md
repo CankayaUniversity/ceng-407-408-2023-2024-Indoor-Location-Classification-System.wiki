@@ -11,3 +11,4 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 ***
 ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Literature-Review)
 ***
+## [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Requirement-Specification(SRS))
