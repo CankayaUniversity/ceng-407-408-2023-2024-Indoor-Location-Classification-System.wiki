@@ -1,49 +1,42 @@
 # 1. Introduction
+
+***
+
 # 2. Abstract
 
 ***
+
 ##      3. Python Libraries 
 ### 3.1. Introduction to Python Libraries
-Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and many more.
+Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and more.
 
-1. **_OpenCV_**, is an open-source library for image processing and computer vision.
-2. **_Scikit-learn_**, includes many machine learning algorithms such as classification, regression, clustering, and dimension reduction.
-3. **_TensorFlow_**, is used to build deep learning models and is ideal for applications such as object detection, face recognition, and natural language processing.
-4. **_Keras_**, is an open-source artificial neural network library and can be used in conjunction with other machine learning libraries like TensorFlow, Theano.
-5. **_PyTorch_**, is an open-source machine learning library developed by Facebook and is used to build deep learning models similar to TensorFlow.
-6. **_Chainer_**, is used to build deep learning models.
-7. **_Hyperlearn_**, is a machine learning library optimized for working with large datasets.
-8. **_Pillow_**, is used for image processing.
-9. **_Scikit-image_**, is used for image processing.
-10. **_Sci-py_**, is used for scientific and technical calculations.
-11. **_Mahotas_**, is used for image processing and computer vision.
-12. **_SimpleITK_**, is used for medical(mostly) image processing, analysis and overlapping images.
-13. **_pgmagick_**, is used for image processing.
-14. **_Caffe_**, is used to build deep learning models.
-15. **_wxPython_**, is used to create graphical user interfaces.
-16. **_PyQt_**, is used to create graphical user interfaces.
+1. **Image Processing and Computer Vision Libraries**: These libraries are used for image processing and computer vision applications. These libraries include `OpenCV`, `Pillow`, `Scikit-image`, `Mahotas`, `SimpleITK`, and `pgmagick`.
+
+2. **Machine Learning Libraries**: These libraries are used to create machine learning and deep learning models. These libraries include `Scikit-learn`, `TensorFlow`, `Keras`, `PyTorch`, `Chainer`, `Hyperlearn`, and `Caffe`.
+
+3. **Graphical User Interface (GUI) Libraries**: These libraries are used to create graphical user interfaces for desktop applications. These libraries include `wxPython` and `PyQt`.
+
+4. **Cross-Platform Mobile Application Development Libraries**: These libraries are used to develop cross-platform mobile applications. These libraries include `Kivy` and `BeeWare`. You can create applications that run on Windows, Linux, macOS, iOS, and Android with these libraries.
+
+5. **Web Development Libraries**: These libraries are used to develop web applications. These libraries include `Django`.
+
+6. **Scientific Computing Libraries**: These libraries are used for scientific and technical computations. These libraries include `Sci-py`.
+
 
 
 ### 3.2. Sample Functions
 
-1. OpenCV: The `cv2.imread()` function is used to read an image. The `cv2.cvtColor()` function is used to change the color space of an image. The `cv2.matchTemplate()` function is used to search for a template in an image. The `cv2.Canny()` function is used to detect edges in an image.
-2. Scikit-learn: The `train_test_split()` function is used to split the data into training and test sets. The `KMeans()` function is used for clustering.
-3. TensorFlow: The `tf.keras.models.Sequential()` function is used to create a sequential model. The `tf.keras.layers.Dense()` function is used to add a fully connected layer.
-4. Keras: The `keras.models.Sequential()` function is used to create a sequential model. The `keras.layers.Dense()` function is used to add a fully connected layer. The `keras.preprocessing.image.ImageDataGenerator()` class is used for image data augmentation. The `keras.callbacks.ModelCheckpoint()` class is used to save model weights during training.
-5. PyTorch: The `torch.nn.Module` class is used to create a customized deep learning model. The `torch.nn.Linear()` function is used to add a fully connected layer. The `torch.utils.data.DataLoader()` class is used for data loading and preprocessing. The `torch.optim.SGD()` class is used to implement the stochastic gradient descent optimization algorithm.
-6. Chainer: The `chainer.datasets.get_mnist()` function is used to download the MNIST dataset. The `chainer.training.Trainer()` class is used to create a training loop. The `chainer.optimizers.Adam()` class is used to implement the Adam optimization algorithm. The `chainer.datasets.get_cifar10()` function is used to download the CIFAR-10 dataset.
-7. Hyperlearn: The `hyperlearn.FastSVM()` class is used to create a fast support vector machine model. The `hyperlearn.FastPCA()` class is used to create a fast PCA (Principal Component Analysis) model. The `hyperlearn.FastTSNE()` class is used to create a fast t-SNE (t-Distributed Stochastic Neighbor Embedding) model.
-8. Pillow: The `Image.open()` function is used to read an image. The `Image.resize()` function is used to change the size of an image. The `Image.rotate()` function is used to rotate an image.
-9. Scikit-image: The `skimage.io.imread()` function is used to read an image. The `skimage.filters.sobel()` function is used to detect edges in an image. The `skimage.color.rgb2gray()` function is used to convert an image to grayscale.
-10. Sci-py: The `scipy.optimize.minimize()` function is used to minimize a function. The `scipy.integrate.quad()` function is used to calculate the integral of a function over a certain range. The `scipy.stats.norm()` class provides normal distribution functions.
-11. Mahotas: The `mahotas.morph.hitmiss()` function is used to detect a specific structure in an image. The `mahotas.segmentation.watershed()` function is used to segment an image. The `mahotas.features.haralick()` function is used to calculate the Haralick texture features of an image. The `mahotas.thresholding.otsu()` function is used to calculate the Otsu threshold for an image.
-12. SimpleITK: The `sitk.ReadImage()` function is used to read an image. The `sitk.SmoothingRecursiveGaussianImageFilter()` class is used to smooth an image. The `sitk.CastImageFilter()` class is used to change the data type of an image.
-13. pgmagick: The `pgmagick.Image().scale()` function is used to scale the size of an image. The `pgmagick.Geometry()` class is used to specify the size and position of an image. The `pgmagick.Draw()` class is used to draw on an image. The `pgmagick.Color()` class is used to create a color.
-14. Caffe: The `caffe.Net()` function is used to create a deep learning model. The `caffe.Solver()` class is used to train a deep learning model. The `caffe.io.load_image()` function is used to read an image.
-15. wxPython: The `wx.App()` function is used to create an application. The `wx.Frame()` class is used to create a window. The `wx.Panel()` class is used to create a panel within a window. The `wx.Menu()` class is used to create a menu. The `wx.MessageBox()` function is used to display a message box. The `wx.TextCtrl()` class is used to create a text input box. The `wx.CheckBox()` class is used to create a checkbox.
-16. PyQt: The `QApplication()` function is used to create an application. The `QMainWindow()` class is used to create a main window. The `QPushButton()` class is used to create a button. The `QLabel()` class is used to create a label. The `QLineEdit()` class is used to create a text input field. The `QComboBox()` class is used to create a dropdown list box. The `QSlider()` class is used to create a slider.
+1. **OpenCV**: The `cv2.imread()` function is used to read an image. The `cv2.matchTemplate()` function is used to search for a template in an image. The `cv2.Canny()` function is used to detect edges in an image.
 
+2. **Keras**: The `keras.models.Sequential()` function is used to create a sequential model.
 
+3. **PyTorch**: The `torch.nn.Module` class is used to create a customized deep learning model.
+
+4. **Scikit-image**: The `skimage.io.imread()` function is used to read an image. The `skimage.filters.sobel()` function is used to detect edges in an image.
+
+5. **Mahotas**: The `mahotas.morph.hitmiss()` function is used to detect a specific structure in an image. The `mahotas.segmentation.watershed()` function is used to segment an image.
+
+6. **Caffe**: The `caffe.Net()` function is used to create a deep learning model. The `caffe.Solver()` class is used to train a deep learning model. The `caffe.io.load_image()` function is used to read an image.
 
 
 
@@ -74,6 +67,9 @@ photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides in
 
 ### 4.3.Using a Spreadsheet
 Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
+
+
+***
 
 #     5. Train - Testing Research  Phases
 ## 5.1.	Data Collection and Preparation 
@@ -110,6 +106,8 @@ Another way to express an epoch is the number of cycles a training data set comp
 * The number of _**epochs**_ can be anything between one and infinity.
 * The _**batch**_ size is always equal to or more than one and equal to or less than the number of samples in the training set.
 
+
+***
 
 ##      6. Algorithms
 Many algorithms can be used for indoor scene recognition, but deep learning models work particularly well. several methods and algorithms:
@@ -154,6 +152,8 @@ _The following are some essential characteristics and concepts of CNNs:_
 
 _CNNs have been essential in advancing the field of computer vision and are used in a variety of applications ranging from image recognition to medical image analysis._
 
+
+***
 
 
 ##     7.  Apply Machine Learning to Mobile
@@ -251,7 +251,13 @@ The fourth way to train machine learning models for mobile applications is to us
 * Lack of Understanding: Transfer learning can significantly improve performance, but it does not improve understanding of the underlying problem, because the model's decisions are based on learnt patterns and not explicit rules.
 
 
+***
+
 ##     8.  Conclusion of Literature Review
 
+***
+
 ##     9.  Refences
+
+
 ***
