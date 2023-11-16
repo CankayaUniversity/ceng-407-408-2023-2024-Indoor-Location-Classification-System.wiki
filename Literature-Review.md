@@ -79,15 +79,15 @@ photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides in
      
  The process of using a database to store and associate photo data begins by assigning a unique identity (ID) to each photo. These identities 
       are stored in the database table and associated with other metadata for each photo.
-###2.2 Types of Databases and Details
-* 1. SQLite 
-* Usage Purposes: A lightweight and local database suitable for small projects. 
-* Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
+### 2.2 Types of Databases and Details
+ 1. SQLite 
+- Usage Purposes: A lightweight and local database suitable for small projects. 
+- Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
 
-* 2. MySQL 
+ 2. MySQL 
 - Usage Purposes: A relational database that meets larger data storage needs.  
 - Image Processing Project: There is no specific image processing project implemented with MySQL. However, in general, MySQL is used to manage and analyze large data sets, which can be used in image processing applications.
-* 3. PostgreSQL 
+ 3. PostgreSQL 
 - Usage Purposes: A scalable and extremely powerful relational database.  
 - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
 
@@ -273,3 +273,4 @@ The fourth way to train machine learning models for mobile applications is to us
 ##       Conclusion of Literature Review
 
 ##       Refences
+***
