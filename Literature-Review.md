@@ -84,7 +84,7 @@ photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name p
 * Usage Purposes: A lightweight and local database suitable for small projects.
 * Libraries and Tools: The “sqlite3” library can be used to use the SQLite database in Python. 
 * Image Processing Project: An example of an image processing project implemented with SQLite is adding a file or an image to an SQLite table using the SQLite BLOB data type in Python and retrieving this data.
--[LİNK](https://www.geeksforgeeks.org/how-to-insert-image-in-sqlite-using-python/)
+
 * 2. MySQL 
 - Usage Purposes: A relational database that meets larger data storage needs. 
 - Libraries and Tools: “MySQL Connector” can be used to use the MySQL database in Python. 
@@ -93,12 +93,9 @@ photo’s file name could be “2023-CANKAYA UNIVERSITY.jpg”. This file name p
 - Usage Purposes: A scalable and extremely powerful relational database. 
 - Libraries and Tools: The “psycopg2” library can be used to use the PostgreSQL database in Python. 
 - Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
--[LİNK](https://github.com/drotiro/postpic)
-### 3.Using a Spreadsheet
 
+### 3.Using a Spreadsheet
 Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
-### Conclusion
-In this project, the PostgreSQL database was chosen to effectively implement photo tagging methods and determine the locations where users take photos. The reasons for choosing PostgreSQL include its ability to respond to the project’s requirements and scalability needs, and the relational database structure’s ability to meet the project’s data management requirements. This choice allows for effective storage, querying, and updating of a large data set, thus facilitating accurate indoor location tagging. Thanks to the scalable structure of PostgreSQL, it can maintain performance as the project grows and more photos are added. This ensures the long-term sustainability of the project.
 
 #       Train - Testing Research  Phases
 ## 1.	Data Collection and Preparation 
