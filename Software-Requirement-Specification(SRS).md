@@ -9,41 +9,50 @@ This document details a mobile application project aiming to determine users' lo
 
 Our project is a mobile application that aims to determine users' locations through photos taken indoors. The application offers users the following functions and features:
 
-•	After downloading the application, users can take a photo at their current location and upload it to the application. The application sends the photo to the server, which compares it with pre-trained deep-learning models. If the photo shows 80% or more similarity with existing models, the server locates the user on the indoor map and returns the information to the application. The application shows the user's location and nearby points of interest, providing an alternative to inadequate floor plans and offering users a quick and efficient solution.
+• After downloading the application, users can take a photo of their location and upload it to the application. The app sends the photo to the server, and the server compares the photo to its pre-trained models. If the photo is similar to existing models to a certain extent or more, the application shows the user its location. This offers an alternative to inadequate floor plan maps and provides users with a quick and effective solution.
 
-•	Users can contribute to improving the application in areas where it is not yet operational by taking and uploading photos. This community-supported feature enhances the application's coverage.
+• The application, while analyzing the photos taken by users, resizes the dimensions of the photos to a specific size. The new size ensures both fast internet transmission and a sufficient level of detail. The deep learning stage is performed on the server for performance reasons. This allows users to obtain quick and accurate results. The server stores the photos in the database and uses them to train new models when needed. This ensures that the application remains continuously updated and adaptable to new locations.
 
-•	The application analyzes photos taken by users, fixing the photo size at 512x512 pixels. This size ensures both fast internet transmission and sufficient detail. The deep learning stage is performed on the server for performance reasons, enabling users to obtain quick and accurate results. The server stores the photos in the database and uses them to train new models, ensuring the application remains up-to-date and adaptable to new locations.
 The limitations, assumptions, and dependencies of our project are as follows:
 
-•	The project will only be developed for mobile devices with the Android operating system. iOS or other operating systems will not be supported.
+• The project will only be developed for mobile devices with the Android operating system. iOS or other operating systems will not be supported.
 
-•	The project will exclusively operate indoors. Results may not be accurate in outdoor or poorly lit environments.
+• The project will exclusively operate indoors. Results may not be accurate in outdoor or poorly lit environments.
 
-•	The project requires users to have an internet connection; otherwise, the application will not function.
+• The project requires users to have an internet connection; otherwise, the application will not function.
 
-•	Users must grant camera permission for the application to work.
+• Users must grant camera permission for the application to work.
 
-•	User registration and login are mandatory for using the application.
+• User registration and login are mandatory for using the application.
 
 The scope of our project is to assist users in determining their locations indoors, providing them with a better experience. This facilitates time and energy savings, comfortable navigation in spaces, and exploration of new places. Our project offers an innovative and creative solution in the field of indoor navigation.
 
 1.3. Glossary
 
-•	Deep Learning: A learning method based on neural networks with the ability to recognize and learn complex patterns.
+• Deep Learning: A learning method based on neural networks with the ability to recognize and learn complex patterns.
 
-•	Similarity Threshold: The value determining the similarity ratio between the user's photo and reference photos.
+• Similarity Threshold: The value determining the similarity ratio between the user's photo and reference photos.
 
-•	Indoor Map: A symbolic map illustrating the layout of an indoor space.
+• Indoor Map: A symbolic map illustrating the layout of an indoor space.
 
-•	Photo Analysis: The process of extracting and classifying features from photos using image processing techniques.
+• Photo Analysis: The process of extracting and classifying features from photos using image processing techniques.
 
 
 ### 2. OVERALL DESCRIPTION 
 
 2.1. Product Perspective
  
-The project includes a mobile application that analyzes photos taken by users using a deep-learning model to determine their locations. The application visually represents users' locations on an indoor map. Key features of the application include photo capture, upload, and result viewing. The application communicates with the server, sending photos to the deep learning model and receiving results. The server stores photos in a database for training new models. The application communicates with the server through an internet connection, requiring user location information, camera permission, and registration.
+• The project includes a mobile application that analyzes photos taken by users using a deep-learning model to determine their locations. 
+
+• The application visually represents users' locations on an indoor map. 
+
+• Key features of the application include photo capture, upload, and result viewing. 
+
+• The application communicates with the server, sending photos to the deep learning model and receiving results. 
+
+• The server stores photos in a database for training new models. 
+
+• The application communicates with the server over an internet connection and requests camera permission from the user.
 
 2.1.1. Development Methodology
 
@@ -53,21 +62,20 @@ The Agile development methodology will be employed, ensuring the project is cont
 
 The target audience for our project is the general user base requiring indoor location determination. Users can identify their indoor locations through photos taken using the application. Users must possess the following features to use the application
 
-•	Have a mobile device with the Android operating system.
+• Have a mobile device with the Android operating system.
 
-•	Have an internet connection.
+• Have an internet connection.
 
-•	Register and log in to the application.
+• Register and log in to the application.
 
-•	Grant camera permission to the application.
+• Grant camera permission to the application.
 
 
 
 
  
 
-***
-
+* * * 
 ### 3.Specific Requirements 
  
 3.1. Interface Requirements 
