@@ -2,8 +2,7 @@
 Nowadays, with the widespread use of mobile devices, the integration of advanced technologies into our daily lives has become increasingly important. Among these technologies, image recognition is a notable field that promises innovative solutions to address various challenges. One of these challenges is improving the user experience indoors, where traditional GPS-based location services face their limitations. The goal of this project is to redefine indoor navigation by leveraging the power of image recognition techniques to classify the location of images taken indoors. By combining machine learning techniques, particularly those based on computer vision, it aims to provide users with real-time information about exactly where they are in each building.Unlike outdoors, where GPS signals are not dominant, indoor navigation requires exact details. Interior spaces with complex layouts and diverse functions can pose problems for mainstream geolocation applications. This project aims to provide users with an improved and contextually appropriate indoor positioning system by addressing the inherent limitations of GPS indoors.
 
 # 2. Abstract
-
-***
+In today's context, the paramount significance of integrating widely used mobile devices and advanced technologies into our daily lives is underscored. Among these technologies, one notable area that promises to provide solutions to various challenges is image recognition technology. One of these challenges is improving the user experience indoors, where traditional GPS-based location services are at their limits. This project aims to redefine indoor navigation by leveraging the power of image recognition techniques to classify the location of images taken indoors. By combining machine learning techniques, particularly those based on computer vision, it aims to provide users with real-time information about exactly where they are in each building. Unlike outdoors, where GPS signals don't dominate, indoor navigation requires precise detail. Interior spaces with complex layouts and diverse functions can present challenges for mainstream geolocation applications Therefore, this initiative aims to provide users with an improved and contextually appropriate indoor positioning system by addressing the inherent limitations of GPS indoors.
 
 ##      3. Python Libraries 
 ### 3.1. Introduction to Python Libraries
@@ -85,7 +84,7 @@ CNNs can learn visual hierarchy through convolution operations. These features a
  Long Short-Term Memory Networks (LSTM) are a type of RNNs developed to increase their ability to model long-term dependencies over time. LSTMs can learn long-term dependencies more effectively, overcoming the problems in RNNs, especially thanks to their long-term memory and ability to store information.
 ### Densely Connected Convolutional Networks (DenseNet)
  DenseNet design is based on a simple and basic principle. DenseNet's architecture consists of transition layers and dense blocks. Each convolution layer in a dense block is connected to every other layer in the block. This is accomplished by connecting the output of each layer to the input of the next layer, creating a shortcut connection. Transition layers allow the network to grow effectively by reducing the size of feature maps between dense blocks.
-### (Scale Invariant Feature Transform) and kNN ( K-Nearest Neighbors)
+### SIFT (Scale Invariant Feature Transform) and kNN ( K-Nearest Neighbors)
  SIFT is an algorithm used to extract features that are robust to scale change. It finds salient points in the scene and extracts feature vectors specific to these points. These feature vectors are resilient to scale, rotation, and illumination changes. Thanks to these features, the SIFT algorithm can match similar features at different image viewing angles and in various conditions. The SIFT algorithm is often used in feature matching and object recognition applications.
  The kNN algorithm uses most of its nearest neighbors to classify or predict a data point. In the context of scene recognition, it is commonly used to determine the class of a data point using feature vectors of pre-labeled sample images. As a negative feature of kNN algorithm, in large data sets and high-dimensional feature spaces, the computational cost may increase.
 
@@ -184,12 +183,12 @@ Despite its advantages, transfer learning comes with certain drawbacks. One sign
 ***
 
 ##     8.  Conclusion of Literature Review
-
+Our research focuses on the indoor navigation challenges encountered with the widespread use of mobile devices and addresses the potential of image recognition and machine learning techniques to provide innovative solutions to these problems. Python libraries offer useful tools for image processing, computer vision, machine learning and mobile application development.  Photo tagging methods emphasize effective organization of digital images using filenames, databases, and spreadsheets, creating a rich dataset for model training. Data collection and preparation processes highlight the importance of a robust dataset as the foundation for success in machine learning. Techniques to support model training ensure the accuracy of the model by dealing with the complexities of the dataset and increasing its generalization capabilities. Various model types, architectures, and image recognition algorithms address different solutions for indoor scene recognition projects. These models include various structures such as Convolutional Neural Networks (CNNs), Residual Networks (ResNets), Recurrent Neural Networks (RNNs) and others. The chapter on applying machine learning to mobile devices examines various approaches, including general-purpose cloud computing, hosted machine learning, on-device learning, and transfer learning. The advantages and challenges of each method should be carefully evaluated based on factors such as privacy, device resources, and deployment flexibility. In summary, as a result of our research and investigations examines the integration of image recognition and machine learning techniques in indoor navigation, highlighting the great potential of these technologies to improve user experience.  
 ***
 
-##     9.  Refences
+##     9.  References
 
-6-Algorithms Referances
+6-Algorithms References
 * https://en.wikipedia.org/wiki/Convolutional_neural_network
 * https://en.wikipedia.org/wiki/Recurrent_neural_network
 * https://en.wikipedia.org/wiki/Capsule_neural_network
