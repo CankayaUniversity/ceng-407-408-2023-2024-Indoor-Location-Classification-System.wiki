@@ -189,5 +189,20 @@ Despite its advantages, transfer learning comes with certain drawbacks. One sign
 
 ##     9.  Refences
 
+6-Algorithms Referances
+* https://en.wikipedia.org/wiki/Convolutional_neural_network
+* https://en.wikipedia.org/wiki/Recurrent_neural_network
+* https://en.wikipedia.org/wiki/Capsule_neural_network
+* https://en.wikipedia.org/wiki/Autoencoder
+* https://inc.ucsd.edu/mplab/users/marni/Igert/Lazebnik_06.pdf
+* https://en.wikipedia.org/wiki/Bag-of-words_model_in_computer_vision
+* https://ieeexplore.ieee.org/document/8489354
+* https://en.wikipedia.org/wiki/Gated_recurrent_unit
+* https://stanford.edu/~jlmcc/papers/PDP/Chapter2.pdf
+* https://ora.ox.ac.uk/objects/uuid:dd8473bd-2d70-424d-881b-86d9c9c66b51
+* https://ui.adsabs.harvard.edu/abs/2016Natur.538..471G/abstract
+* https://jair.org/index.php/jair/article/view/10239
+* https://link.springer.com/article/10.1007/s10462-009-9124-7
+* https://ieeexplore.ieee.org/document/8913613
 
 ***
