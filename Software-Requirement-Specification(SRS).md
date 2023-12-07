@@ -1,11 +1,11 @@
 ### 1. INTRODUCTION  
 
 
-1.1. Purpose 
+**1.1. Purpose** 
 
 This document details a mobile application project aiming to determine users' locations through photos taken indoors. The project's goal is to enable users to easily find their whereabouts in large indoor spaces, such as shopping malls, hospitals, or schools, without getting lost or asking for directions. The purpose of this document is to define the project's requirements, constraints, and proposed software functionality. It outlines the necessary steps and processes for the successful completion of the project, assisting all stakeholders – developers, test engineers, project managers, and end-users – in understanding the project's goals and expectations. The document serves as a reference throughout the project's stages, facilitating continuous monitoring and corrections when needed. Additionally, it establishes a foundation for future maintenance and updates.
 
-1.2. Scope 
+**1.2. Scope** 
 
 Our project is a mobile application that aims to determine users' locations through photos taken indoors. The application offers users the following functions and features:
 
@@ -27,7 +27,7 @@ The limitations, assumptions, and dependencies of our project are as follows:
 
 The scope of our project is to assist users in determining their locations indoors, providing them with a better experience. This facilitates time and energy savings, comfortable navigation in spaces, and exploration of new places. Our project offers an innovative and creative solution in the field of indoor navigation.
 
-1.3. Glossary
+**1.3. Glossary**
 
 • Deep Learning: A learning method based on neural networks with the ability to recognize and learn complex patterns.
 
@@ -40,7 +40,7 @@ The scope of our project is to assist users in determining their locations indoo
 
 ### 2. OVERALL DESCRIPTION 
 
-2.1. Product Perspective
+**2.1. Product Perspective**
  
 • The project includes a mobile application that analyzes photos taken by users using a deep-learning model to determine their locations. 
 
@@ -54,11 +54,11 @@ The scope of our project is to assist users in determining their locations indoo
 
 • The application communicates with the server over an internet connection and requests camera permission from the user.
 
-2.1.1. Development Methodology
+**2.1.1. Development Methodology**
 
 The Agile development methodology will be employed, ensuring the project is continually updatable and can be developed based on user feedback. The project stages will be planned and implemented in regular sprints. Each sprint includes delivering a software piece that meets the specified requirements. Each sprint comprises requirement analysis, design, coding, testing, and evaluation phases. After each sprint, the software's functionality, quality, and usability are assessed, and necessary improvements are made. At the project's conclusion, a software product that meets all requirements and ensures user satisfaction will be delivered.
 
-2.2. User Features 
+**2.2. User Features**
 
 The target audience for our project is the general user base requiring indoor location determination. Users can identify their indoor locations through photos taken using the application. Users must possess the following features to use the application
 
