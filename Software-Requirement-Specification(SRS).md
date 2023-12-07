@@ -82,6 +82,7 @@ The target audience for our project is the general user base requiring indoor lo
  
 3.1.1. User Interface 
   The user interface will be worked on Android Mobile devices.
+
 3.1.2. Hardware Interface 
   Minimum System Requirements:
   - CPU: 4 cores or more (1Ghz)
@@ -91,8 +92,10 @@ The target audience for our project is the general user base requiring indoor lo
   - Camera: 2 Megapixel
   - 1 Mb/s internet connection
   - Operating System: Android 7 (Nougat)
+
 3.1.3.Software Interface 
   There are no external software interface requirements.
+
 3.1.4. Communication Interface 
   A stable internet connection is needed.
 
