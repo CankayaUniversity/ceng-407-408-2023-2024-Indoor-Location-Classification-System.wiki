@@ -28,14 +28,12 @@ The limitations, assumptions, and dependencies of our project are as follows:
 The scope of our project is to assist users in determining their locations indoors, providing them with a better experience. This facilitates time and energy savings, comfortable navigation in spaces, and exploration of new places. Our project offers an innovative and creative solution in the field of indoor navigation.
 
 **1.3. Glossary**
-
-• Deep Learning: A learning method based on neural networks with the ability to recognize and learn complex patterns.
-
-• Similarity Threshold: The value determining the similarity ratio between the user's photo and reference photos.
-
-• Indoor Map: A symbolic map illustrating the layout of an indoor space.
-
-• Photo Analysis: The process of extracting and classifying features from photos using image processing techniques.
+| TERM | DEFINATION|
+|---|---|
+| Deep Learning | A learning method based on neural networks with the ability to recognize and learn complex patterns.  |
+| Similarity Threshold | The value determining the similarity ratio between the user's photo and reference photos. |
+| Indoor Map | A symbolic map illustrating the layout of an indoor space. |
+| Photo Analysis  |  The process of extracting and classifying features from photos using image processing techniques. |
 
 
 ### 2. OVERALL DESCRIPTION 
