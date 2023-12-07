@@ -105,10 +105,5 @@ The target audience for our project is the general user base requiring indoor lo
 
 ### 3.2 Detailed Description of Functional Requirements 
  
-#### 3.2.1 Template for Describing Functional Requirements 
- 
-
-
-
 
 ### 3.3 Non-Functional Requirements 
