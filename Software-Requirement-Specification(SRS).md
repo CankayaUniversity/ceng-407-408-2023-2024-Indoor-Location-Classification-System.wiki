@@ -154,3 +154,27 @@ The target audience for our project is the general user base requiring indoor lo
  
 
 ### 3.3 Non-Functional Requirements 
+
+**3.3.1 Performance**
+
+Requirement: The application must perform deep learning analysis within a reasonable time frame
+
+Rationale: Quick analysis enhances user experience and responsiveness.
+
+**3.3.2 Usability**
+
+Requirement: The user interface must be intuitive and user-friendly.
+
+Rationale: A user-friendly interface ensures ease of use and wider acceptance among the target audience.
+
+**3.3.3 Security**
+
+Requirement: User data, including photos and personal information, must be securely stored and transmitted.
+
+Rationale: Ensuring data security is paramount for user trust and compliance with privacy standards.
+
+**3.3.4 Compatibility**
+
+Requirement: The application must be compatible with Android devices running version 7 (Nougat) or later.
+
+Rationale: Compatibility ensures a broader user base and extends the application's lifespan.
