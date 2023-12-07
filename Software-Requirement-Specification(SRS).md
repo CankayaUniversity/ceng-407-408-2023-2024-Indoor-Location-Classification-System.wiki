@@ -84,7 +84,7 @@ The target audience for our project is the general user base requiring indoor lo
 
   The user interface will be worked on Android Mobile devices.
 
-#### 3.1.2. Hardware Interface 
+#### 3.1.2 Hardware Interface 
 
   Minimum System Requirements:
   - CPU: 4 cores or more (1Ghz)
@@ -95,15 +95,64 @@ The target audience for our project is the general user base requiring indoor lo
   - 1 Mb/s internet connection
   - Operating System: Android 7 (Nougat)
 
-#### 3.1.3.Software Interface 
+#### 3.1.3 Software Interface 
 
   There are no external software interface requirements.
 
-#### 3.1.4. Communication Interface 
+#### 3.1.4 Communication Interface 
 
   A stable internet connection is needed.
 
 ### 3.2 Detailed Description of Functional Requirements 
+
+**3.2.1 Access to the Internet and Permissions**
+
+* Requirement: An internet connection is necessary for the application to function.
+
+ Description: For the application to run and communicate with the server, users must have a stable internet connection.
+* Requirement: The application must ask permission to use the camera.
+
+ Description: To take photos with the device's camera, users need to allow the application to access the camera.
+
+**3.2.2 System Requirements**
+
+* Requirement: The application must function on smartphones running Android 7 (Nougat) or later.
+
+ Description: The minimal system prerequisites guarantee peak efficiency on compatible Android iterations.
+
+* Requirement: The device must have a 2 Megapixel or higher camera.
+
+ Description: For better results, the system needs more resolution.
+
+* Requirement: The device has at least a 4-core processor unit, 2 GB RAM and 1 GB available space or more.
+
+ Description: For the application run smoothly.
+
+**3.2.3 Database Management**
+
+* Requirement: A database on the server must hold uploaded pictures.
+
+ Description: Images are kept to ensure that the accuracy of the application keeps getting better and to train models in the future.
+
+**3.2.4 Photo Analysis**
+
+* Requirement: The server must receive the uploaded photo
+
+ Description: The application communicates with the server to analyze the photo and upload it.
+
+* Requirement: The server must resize the photo for effective processing.
+
+ Description: The dimensions of the photo are optimized for fast internet transmission and accurate deep learning analysis.
+
+* Requirement: The server must perform deep learning analysis on the photo.
+
+ Description: The deep learning model determines the user's location by comparing the uploaded photo against pre-trained models.
+
+* Requirement: The application must display the user's location.
+
+ Description: If the similarity threshold is met, the application displays an indoor map containing the user's location.
+
+
  
 
 ### 3.3 Non-Functional Requirements 
