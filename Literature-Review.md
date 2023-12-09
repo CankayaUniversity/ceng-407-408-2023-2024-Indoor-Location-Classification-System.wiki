@@ -8,17 +8,17 @@ In today's context, the paramount significance of integrating widely used mobile
 ### 3.1. Introduction to Python Libraries
 Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and more.
 
-1. **Image Processing and Computer Vision Libraries**[1]: These libraries are used for image processing and computer vision applications. These libraries include `OpenCV`, `Pillow`, `Scikit-image`, `Mahotas`, `SimpleITK`, and `pgmagick`.
+1. **Image Processing and Computer Vision Libraries** [1]: These libraries are used for image processing and computer vision applications. These libraries include `OpenCV`, `Pillow`, `Scikit-image`, `Mahotas`, `SimpleITK`, and `pgmagick`.
 
-2. **Machine Learning Libraries**[2]: These libraries are used to create machine learning and deep learning models. These libraries include `Scikit-learn`, `TensorFlow`, `Keras`, `PyTorch`, `Chainer`, `Hyperlearn`, and `Caffe`.
+2. **Machine Learning Libraries** [2]: These libraries are used to create machine learning and deep learning models. These libraries include `Scikit-learn`, `TensorFlow`, `Keras`, `PyTorch`, `Chainer`, `Hyperlearn`, and `Caffe`.
 
-3. **Graphical User Interface (GUI) Libraries**[3]: These libraries are used to create graphical user interfaces for desktop applications. These libraries include `wxPython` and `PyQt`.
+3. **Graphical User Interface (GUI) Libraries** [3]: These libraries are used to create graphical user interfaces for desktop applications. These libraries include `wxPython` and `PyQt`.
 
-4. **Cross-Platform Mobile Application Development Libraries**[4]: These libraries are used to develop cross-platform mobile applications. These libraries include `Kivy` and `BeeWare`. You can create applications that run on Windows, Linux, macOS, iOS, and Android with these libraries.
+4. **Cross-Platform Mobile Application Development Libraries** [4]: These libraries are used to develop cross-platform mobile applications. These libraries include `Kivy` and `BeeWare`. You can create applications that run on Windows, Linux, macOS, iOS, and Android with these libraries.
 
-5. **Web Development Libraries**[5]: These libraries are used to develop web applications. These libraries include `Django`.
+5. **Web Development Libraries** [5]: These libraries are used to develop web applications. These libraries include `Django`.
 
-6. **Scientific Computing Libraries**[6]: These libraries are used for scientific and technical computations. These libraries include `Sci-py`.
+6. **Scientific Computing Libraries** [6]: These libraries are used for scientific and technical computations. These libraries include `Sci-py`.
 
 
 
