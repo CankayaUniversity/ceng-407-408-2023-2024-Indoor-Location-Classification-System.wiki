@@ -178,3 +178,10 @@ Rationale: Ensuring data security is paramount for user trust and compliance wit
 Requirement: The application must be compatible with Android devices running version 7 (Nougat) or later.
 
 Rationale: Compatibility ensures a broader user base and extends the application's lifespan.
+
+## Use Case
+
+![Mobile App](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/18fa79b7-15f4-443d-b65a-c57df39dbc4b)
+
+![Server,](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/69d6848a-ea98-4f63-94ae-b49a2f3194b9)
+
