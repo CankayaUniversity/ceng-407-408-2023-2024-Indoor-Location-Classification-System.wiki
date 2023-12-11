@@ -8,7 +8,7 @@ In today's context, the paramount significance of integrating widely used mobile
 ### 3.1. Introduction to Python Libraries
 Python includes many libraries that can facilitate our work. These libraries can assist in areas such as image processing, machine learning, deep learning, and more.
 
-1. **Image Processing and Computer Vision Libraries** [[1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Blast-Strike/wiki/Software-Requirement-Specification-(SRS)#223-gaming-preferences): These libraries are used for image processing and computer vision applications. These libraries include `OpenCV`, `Pillow`, `Scikit-image`, `Mahotas`, `SimpleITK`, and `pgmagick`.
+1. **Image Processing and Computer Vision Libraries** [[1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Literature-Review/_edit#9--references): These libraries are used for image processing and computer vision applications. These libraries include `OpenCV`, `Pillow`, `Scikit-image`, `Mahotas`, `SimpleITK`, and `pgmagick`.
 
 2. **Machine Learning Libraries** [2]: These libraries are used to create machine learning and deep learning models. These libraries include `Scikit-learn`, `TensorFlow`, `Keras`, `PyTorch`, `Chainer`, `Hyperlearn`, and `Caffe`.
 
