@@ -184,6 +184,17 @@ Rationale: Compatibility ensures a broader user base and extends the application
 ## Use Case
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/51656dc6-8e6a-49f4-8b12-7ff89188ddd8" data-canonical-src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/51656dc6-8e6a-49f4-8b12-7ff89188ddd8" width="750" height="618" />
 
+| Use Case Number   | UC-1 |
+|-------------------|-----------|
+| Use Case Name     |  |
+| Actor             |  |
+| Description       |  |
+| Precondition      |  |
+| Scenario          |  |
+| Postcondition     |  |
+| Exceptions        |  |
+| Realted Use Cases |  |
+
 <br><br>
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" data-canonical-src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" width="750" height="618" />
