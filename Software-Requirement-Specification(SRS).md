@@ -169,6 +169,8 @@ Rationale: A user-friendly interface ensures ease of use and wider acceptance am
 
 **3.3.3 Security**
 
+
+
 Requirement: User data, including photos and personal information, must be securely stored and transmitted.
 
 Rationale: Ensuring data security is paramount for user trust and compliance with privacy standards.
@@ -180,8 +182,8 @@ Requirement: The application must be compatible with Android devices running ver
 Rationale: Compatibility ensures a broader user base and extends the application's lifespan.
 
 ## Use Case
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/51656dc6-8e6a-49f4-8b12-7ff89188ddd8" data-canonical-src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/51656dc6-8e6a-49f4-8b12-7ff89188ddd8" width="750" height="618" />
 
-![Mobile App](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/18fa79b7-15f4-443d-b65a-c57df39dbc4b)
+<br><br>
 
-![Server,](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/69d6848a-ea98-4f63-94ae-b49a2f3194b9)
-
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" data-canonical-src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" width="750" height="618" />
