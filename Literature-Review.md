@@ -197,19 +197,30 @@ Our research focuses on the indoor navigation challenges encountered with the wi
 * [6]
 
 6-Algorithms References
-* https://en.wikipedia.org/wiki/Convolutional_neural_network
-* https://en.wikipedia.org/wiki/Recurrent_neural_network
-* https://en.wikipedia.org/wiki/Capsule_neural_network
-* https://en.wikipedia.org/wiki/Autoencoder
-* https://inc.ucsd.edu/mplab/users/marni/Igert/Lazebnik_06.pdf
-* https://en.wikipedia.org/wiki/Bag-of-words_model_in_computer_vision
-* https://ieeexplore.ieee.org/document/8489354
-* https://en.wikipedia.org/wiki/Gated_recurrent_unit
-* https://stanford.edu/~jlmcc/papers/PDP/Chapter2.pdf
-* https://ora.ox.ac.uk/objects/uuid:dd8473bd-2d70-424d-881b-86d9c9c66b51
-* https://ui.adsabs.harvard.edu/abs/2016Natur.538..471G/abstract
-* https://jair.org/index.php/jair/article/view/10239
-* https://link.springer.com/article/10.1007/s10462-009-9124-7
-* https://ieeexplore.ieee.org/document/8913613
+
+* [1] - "Convolutional Neural Networks (CNNs)," TensorFlow Documentation, [Online]. Available: https://www.tensorflow.org/tutorials/images/cnn -[Accessed 6 December 2023]
+
+* [2] - "Recurrent Neural Networks (RNNs)," TensorFlow Documentation, [Online]. Available: https://www.tensorflow.org/guide/keras/rnn - [Accessed 6 December 2023]
+
+* [3] - Autoencoders: “An Introduction to Autoencoders” [Online]. Available: https://arxiv.org/abs/2201.03898 [Accessed 11 December 2023]
+    
+* [4] - “An Introduction to Autoencoders” [Online]. https://arxiv.org/abs/2201.03898 [Accessed 11 December 2023] 
+
+* [5] - Spatial Pyramid Matching (SPM): “Beyond Bags of Features: Spatial Pyramid Matching for Recognizing Natural Scene Categories” [Online]. (https://ieeexplore.ieee.org/document/1641019) [Accessed 11 December 2023]
+
+* [6] - G. Csurka, C. R. Dance, L. Fan, J. Willamowski, C. Bray, "Visual Categorization with Bags of Keypoints," ECCV 2004, [Online]. Available: https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/csurka-eccv-04.pdf - [Accessed 6 December 2023]
+
+* [7] - K. Cho, B. Van Merriënboer, C. Gulcehre, D. Bahdanau, F. Bougares, H. Schwenk, Y. Bengio, "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation," EMNLP 2014, [Online]. Available: https://arxiv.org/abs/1406.1078 - [Accessed 6 December 2023]
+
+* [8] - A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, I. Polosukhin, "Attention is All You Need," NeurIPS 2017, [Online]. Available: https://arxiv.org/abs/1706.03762 - [Accessed 6 December 2023]
+
+* [9] - L. Breiman, "Bagging Predictors," Machine Learning, 1996, [Online]. Available: https://link.springer.com/article/10.1007/BF00058655 -[Accessed 6 December 2023]
+
+* [10] - D. C. G. Lima, A. A. C. Albuquerque, D. Menotti, "A Comprehensive Review of 3D Convolutional Neural Networks," Signal Processing: Image Communication, 2020, [Online]. Available: https://www.sciencedirect.com/science/article/pii/S0923596520300976 - [Accessed 6 December 2023]
+
+* [11] - Processing Foundation, "Draw," [Online]. Available: https://processing.org/reference/draw_.html - [Accessed 6 December 2023]
+
+* [12] - A. Krizhevsky, I. Sutskever, G. E. Hinton, "ImageNet Classification with Deep Convolutional Neural Networks," NeurIPS 2012, [Online]. Available: https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf - [Accessed 6 December 2023]
+
 
 ***
