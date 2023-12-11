@@ -189,12 +189,18 @@ Our research focuses on the indoor navigation challenges encountered with the wi
 ##     9.  References
 
 3-Python Libraries References
-* [1]
-* [2]
-* [3]
-* [4]
-* [5]
-* [6]
+* [1] Neptune, A. I. "Image Processing in Python: Libraries for Machine Learning."[Online]. 
+Available: https://neptune.ai/blog/image-processing-python-libraries-for-machine-learning. [Accessed 12 November 2023]
+* [2] "Python Machine Learning Library." Coursera Articles [Online].
+Available: https://www.coursera.org/articles/python-machine-learning-library. [Accessed 12 November 2023]
+* [3] "Top Python GUI Libraries." AskPython [Online].
+Available: https://www.askpython.com/python-modules/top-best-python-gui-libraries. [Accessed 12 November 2023]
+* [4]"The Best Python Frameworks for Mobile Development and How to Use Them." ActiveState Blog [Online].
+Available: https://www.activestate.com/blog/the-best-python-frameworks-for-mobile-development-and-how-to-use-them/. [Accessed 12 November 2023]
+* [5]"Top Python Frameworks." MonoCubed Blog [Online].
+Available: https://www.monocubed.com/blog/top-python-frameworks/. [Accessed 12 November 2023]
+* [6]"Top 5 Python Libraries and Packages for Numeric and Scientific Applications." Analytics India Magazine [Online].
+Available: https://analyticsindiamag.com/top-5-python-libraries-and-packages-for-numeric-and-scientific-applications. [Accessed 12 November 2023]
 
 6-Algorithms References
 
