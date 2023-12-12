@@ -198,3 +198,29 @@ Rationale: Compatibility ensures a broader user base and extends the application
 <br><br>
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" data-canonical-src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/a0472329-9b65-478f-b26b-89dce7e218d7" width="750" height="618" />
+
+<br/><br/>
+
+| Use Case Number   | UC-2 |
+|-------------------|-----------|
+| Use Case Name     | Photo Optimization |
+| Actor             | Admin, Server |
+| Description       | Optimizing photos using a Python algorithm on the server. |
+| Precondition      | The admin must have uploaded the raw photos to the server. |
+| Scenario          | 1. The admin uploads the raw photos to the server.<br/> 2. The server receives the photos and starts the optimization process.<br/> 3. A Python script is run using libraries like PIL or OpenCV. This script resizes and equalizes the photos, enhances their quality, and reduces their size.<br/> 4. The optimized photos are saved in a designated folder on the server and are ready for further processing.  |
+| Postcondition     | The optimized photos have been saved in a designated folder on the server for further processing. |
+| Exceptions        | - |
+| Related Use Cases | - |
+
+<br/><br/>
+
+| Use Case Number   | UC-3 |
+|-------------------|-----------|
+| Use Case Name     | Model Training with Optimized Photos |
+| Actor             |  Admin, Server |
+| Description       | Training a machine learning model on the server using optimized photos. |
+| Precondition      | The admin must initiate the training process through a command or interface. |
+| Scenario          | 1. The admin initiates the training process through a command or interface.<br/> 2. The server accesses the optimized photos from the designated folder.<br/> 3. A Python script is run using machine learning libraries like TensorFlow or PyTorch. This script trains a model using these optimized photos as input data.<br/> 4. The model learns and adapts according to the provided dataset and parameters set by the admin.<br/> 5. When the training is completed, the results (accuracy, loss metrics, etc.) are given as output for evaluation by the admin. Postconditions: Upon completion of the training, the results (accuracy, loss metrics, etc.) have been given as output for evaluation by the admin. |
+| Postcondition     | - |
+| Exceptions        | - |
+| Related Use Cases | UC-2 |
