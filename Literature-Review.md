@@ -92,20 +92,20 @@ CNNs can learn visual hierarchy through convolution operations. These features a
 
 ##      6. Algorithms
 Many algorithms can be used for indoor scene recognition, but deep learning models work particularly well. several methods and algorithms:
-   * **Convolutional Neural Networks (CNNs):** CNNs are frequently utilized for scene recognition tasks, particularly for pre-trained models such as VGG, ResNet, or Inception. You can use the knowledge you've gained from working with massive datasets like ImageNet with transfer learning.
-   * **Recurrent Neural Networks (RNNs):** RNNs are useful for capturing dependencies over time in sequential data in indoor scenes. Networks with Long Short-Term Memory (LSTM) are a popular option.
-   * **Capsule Networks:** Dynamic Routing Between Capsules (CapsNet) is one example of a capsule network that is intended to better capture hierarchical relationships in the data and may prove helpful in the recognition of intricate indoor scenes.
-   * **Autoencoders:** Autoencoders can be used for unsupervised learning to acquire practical indoor scene representations. One kind of autoencoder that gives the model a probabilistic component is called a variational autoencoder (VAE).
-   * **Spatial Pyramid Matching (SPM):** This technique enables the model to identify patterns at various scales by capturing spatial hierarchies in an image. This has potential applications in indoor scene recognition.
-   * **Bag of Visual Words (BoVW):** The Bag of Visual Words (BoVW) is a conventional technique that uses a histogram of visual words to represent an image. For scene recognition, it can be used in conjunction with SVMs and other machine learning classifiers.
-   * **Gated Recurrent Units (GRUs):** GRUs are a recurrent neural network type that is similar to LSTMs and can be useful for indoor scene recognition, particularly in situations where there is a lack of training data.
-   * **Attention Mechanisms:** By including attention mechanisms in your model, you can help it focus on particular areas of an image, which is useful when identifying significant details in indoor scenes.
-   * **Ensemble Learning:** Merge several models to achieve better results. The predictions of several models can be combined using ensemble techniques like bagging or boosting.
-   * **3D Convolutional Networks:** 3D convolutional networks can be useful for capturing spatiotemporal features in indoor scenes if your data contains depth information or image sequences (such as video).
+   * **Convolutional Neural Networks (CNNs):** [1]CNNs are frequently utilized for scene recognition tasks, particularly for pre-trained models such as VGG, ResNet, or Inception. You can use the knowledge you've gained from working with massive datasets like ImageNet with transfer learning. 
+   * **Recurrent Neural Networks (RNNs):** [2]RNNs are useful for capturing dependencies over time in sequential data in indoor scenes. Networks with Long Short-Term Memory (LSTM) are a popular option. 
+   * **Capsule Networks:** [3]Dynamic Routing Between Capsules (CapsNet) is one example of a capsule network that is intended to better capture hierarchical relationships in the data and may prove helpful in the recognition of intricate indoor scenes.
+   * **Autoencoders:** [4]Autoencoders can be used for unsupervised learning to acquire practical indoor scene representations. One kind of autoencoder that gives the model a probabilistic component is called a variational autoencoder (VAE). 
+   * **Spatial Pyramid Matching (SPM):** [5] This technique enables the model to identify patterns at various scales by capturing spatial hierarchies in an image. This has potential applications in indoor scene recognition.
+   * **Bag of Visual Words (BoVW):** [6] The Bag of Visual Words (BoVW) is a conventional technique that uses a histogram of visual words to represent an image. For scene recognition, it can be used in conjunction with SVMs and other machine learning classifiers.
+   * **Gated Recurrent Units (GRUs):** [7] GRUs are a recurrent neural network type that is similar to LSTMs and can be useful for indoor scene recognition, particularly in situations where there is a lack of training data.
+   * **Attention Mechanisms:** [8] By including attention mechanisms in your model, you can help it focus on particular areas of an image, which is useful when identifying significant details in indoor scenes.
+   * **Ensemble Learning:** [9] Merge several models to achieve better results. The predictions of several models can be combined using ensemble techniques like bagging or boosting.
+   * **3D Convolutional Networks:** [10][11] 3D convolutional networks can be useful for capturing spatiotemporal features in indoor scenes if your data contains depth information or image sequences (such as video).
 
 When selecting an algorithm, take the size of your dataset, the intricacy of the scenes, and the available computational resources into account. Improved performance may result from trying various strategies and honing the selected model on your particular dataset.
 
-**Convolutional Neural Networks (CNNs):** One type of deep learning model called Convolutional Neural Networks (CNNs) is intended to process structured grid data, like images. They showed exceptional efficacy in a range of computer vision tasks, such as object detection, scene recognition, and image classification.
+**Convolutional Neural Networks (CNNs):** [12] One type of deep learning model called Convolutional Neural Networks (CNNs) is intended to process structured grid data, like images. They showed exceptional efficacy in a range of computer vision tasks, such as object detection, scene recognition, and image classification.
 
 The following are some essential characteristics and concepts of CNNs:
 
