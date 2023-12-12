@@ -187,9 +187,9 @@ Rationale: Compatibility ensures a broader user base and extends the application
 | Use Case Number   | UC-1 |
 |-------------------|-----------|
 | Use Case Name     | Mobile Application |
-| Actor             | * Primary Actor: User <br/>* Secondary Actor: Mobile Application, Server |
+| Actor             | • Primary Actor: User <br/>• Secondary Actor: Mobile Application, Server |
 | Description       |  The system uses a mobile application to capture and upload a photo of the user’s surroundings to a server. The server processes the image, identifies the location, and sends back the location information as text and a map to the mobile application. |
-| Precondition      |   * The user has installed the mobile application. <br/>* The user is indoors and wants to find their location with the application. |
+| Precondition      |   • The user has installed the mobile application. <br/>• The user is indoors and wants to find their location with the application. |
 | Scenario          | 1. The user opens the mobile application. <br/> 2. The user clicks the “Take Photo” button to take a photo of their surroundings. <br/> 3. The photo is uploaded to the server for processing. <br/> 4. The server processes the photo and determines the location. <br/> 5. The server sends back the location information to the mobile application, both as text and on a map. |
 | Postcondition     | User receives accurate indoor location or appropriate notification message that guiding next steps. |
 | Exceptions        | **A. Internet Connection Loss** <br/>&nbsp;&nbsp; 1. If the internet is lost after the photo is taken, save the photo locally.<br/>&nbsp;&nbsp; 2. Inform the user about the loss of internet connection.<br/>&nbsp;&nbsp; 3. Retry the upload when the internet connection is restored.<br/> **B. Photo Mismatch**<br/>&nbsp;&nbsp; 1. If no match is found, send the user a “Location not found” notification.<br/>&nbsp;&nbsp; 2. Suggest retaking the photo or choosing a different angle for better matching results.<br/> **C. Multiple Matches**<br/>&nbsp;&nbsp; 1. If multiple matches are found, display all possible locations on the map.<!--<br/>&nbsp;&nbsp; <!-- 2. Allow the user to visually select the correct match from the options displayed on the map. --> |
