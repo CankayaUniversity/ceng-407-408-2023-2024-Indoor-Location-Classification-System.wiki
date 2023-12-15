@@ -258,11 +258,11 @@ Available: https://machinethink.net/blog/machine-learning-device-or-cloud/.
 
 * [31] - Kumar, Yogesh and Kaul, Surabhi and Sood, Kanika, Effective Use of the Machine Learning Approaches on Different Clouds (March 19, 2019). Proceedings of International Conference on Sustainable Computing in Science, Technology and Management (SUSCOM), Amity University Rajasthan, Jaipur - India, February 26-28, 2019, Available at SSRN: https://ssrn.com/abstract=3355203 or [http://dx.doi.org/10.2139/ssrn.3355203](https://dx.doi.org/10.2139/ssrn.3355203)
 
-* [32] -Fergus, Paul, and Chalmers, Carl. "Deploying and Hosting Machine Learning Models." In: Title of the Book, First Online: 19 July 2022. Springer, 2022. DOI: https://doi.org/10.1007/978-3-031-04420-5_13. 
+* [32] -Fergus, Paul, and Chalmers, Carl. "Deploying and Hosting Machine Learning Models." In: Title of the Book, First Online: 19 July 2022. Springer, 2022[Online].Available: https://doi.org/10.1007/978-3-031-04420-5_13. 
 
 * [33] - Google. "On-Device Machine Learning."[Online]. Available: https://developers.google.com/learn/topics/on-device-ml/learn-more.
 
-* [34] - Lu, Jie, Behbood, Vahid, Hao, Peng, Zuo, Hua, Xue, Shan, ve Zhang, Guangquan. "Transfer learning using computational intelligence: A survey." Expert Systems with Applications, cilt 42, 2015, sayfalar 311-322. DOI: 10.1016/j.eswa.2014.09.016. URL: https://www.sciencedirect.com/science/article/abs/pii/S0950705115000179. 
+* [34] - Lu, Jie, Behbood, Vahid, Hao, Peng, Zuo, Hua, Xue, Shan, ve Zhang, Guangquan. "Transfer learning using computational intelligence: A survey." Expert Systems with Applications, cilt 42, 2015, sayfalar 311-322. DOI: 10.1016/j.eswa.2014.09.016. [Online].Available: https://www.sciencedirect.com/science/article/abs/pii/S0950705115000179. 
 
-* [35] - Chu YC, Wang X, Yang Y, et al. Smartphone-based artificial intelligence using a transfer learning algorithm for the detection and diagnosis of middle ear diseases: A retrospective deep learning study. eClinicalMedicine 2023;35:101097. DOI: 10.1016/j.eclinm.2022.101097. 
+* [35] - Chu YC, Wang X, Yang Y, et al. Smartphone-based artificial intelligence using a transfer learning algorithm for the detection and diagnosis of middle ear diseases: A retrospective deep learning study. eClinicalMedicine 2023;35:101097. DOI: 10.1016/j.eclinm.2022.101097. [Online].Available: https://link.springer.com/chapter/10.1007/978-3-031-04420-5_13
 ***
