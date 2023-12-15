@@ -45,7 +45,7 @@ Photo tagging is a crucial tool for organizing and managing digital images. This
 ### 4.1. Using File Name
 Tagging photos using the file name is one of the simplest and most common methods. Each photo’s file name can create a unique identity reflecting the 
 photo’s content, date, or other specific information. This method requires meaningful and consistent organization of file names. For example, a 
-photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides information about the date and location where the photo was taken.
+photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides information about the date and location where the photo was taken.[1]
 ### 4.2. Using a Database
 ###   4.2.1 Usage
      
@@ -61,10 +61,10 @@ photo’s file name could be “ORTAK ALAN 1*.jpg”. This file name provides in
 - Image Processing Project: There is no specific image processing project implemented with MySQL. However, in general, MySQL is used to manage and analyze large data sets, which can be used in image processing applications.
  3. PostgreSQL 
 - Usage Purposes: A scalable and extremely powerful relational database.  
-- Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.
+- Image Processing Project: A project called “PostPic” allows image processing within the PostgreSQL database. This adds a new ‘image’ type to SQL and adds a series of functions to process images and extract features.[2]
 
 ### 4.3.Using a Spreadsheet
-Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude. 
+Using an electronic spreadsheet to create a simple relationship is suitable for small-scale projects. Each row contains a photo and associated location information. Related columns can contain information such as file name, location name, latitude, and longitude.[3] 
 
 
 ***
@@ -202,6 +202,11 @@ Available: https://www.monocubed.com/blog/top-python-frameworks/. [Accessed 12 N
 * [6]"Top 5 Python Libraries and Packages for Numeric and Scientific Applications." Analytics India Magazine [Online].
 Available: https://analyticsindiamag.com/top-5-python-libraries-and-packages-for-numeric-and-scientific-applications. [Accessed 12 November 2023]
 
+4- Methods of Photo Tagging
+
+* [1] "Using File Name,"stackoverflow,[Online].Available:https://stackoverflow.com/questions/20856/recommended-sql-database-design-for-tags-or-tagging [Accessed 10 November 2023]
+* [2] "Using a Database,"stackoverflow,[Online].Available:https://stackoverflow.com/questions/48475/database-design-for-tagging [Accessed 10 November 2023]
+* [3] "Using a Spreadsheet,"superuser,[Online].Available:https://superuser.com/questions/327574/software-for-quickly-tagging-photo-catalogue-and-export-to-spreadsheet [Accessed 10 November 2023]
 
 5- Data Collection and Preparation References
 
