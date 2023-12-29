@@ -2,15 +2,35 @@
 
 # 1. Introduction
 ## 1.1. Purpose
-The purpose of this Software Design Document (SDD) is to provide a comprehensive overview of the design aspects of the Indoor Location Determination project. It outlines the architectural structure, system components, and design considerations necessary for the successful implementation of the application.
+This document details a mobile application project that aims to determine users’ locations by taking photos indoors. The goal of the project is to enable users to find their locations in large indoor spaces such as shopping malls, hospitals, or schools without getting lost or asking for directions. The purpose of this document is to define the project requirements, constraints, and proposed software functionality. It also outlines the steps and processes necessary for the successful completion of the project. This helps developers, test engineers, project managers, and end-users understand the project’s objectives and expectations. The document is used as a reference throughout the project stages and facilitates continuous monitoring and corrections when needed. It also forms a basis for future maintenance and updates.
 
 ## 1.2. Definitions and Acronyms
-SDD: Software Design Document
 
-UI: User Interface
+Deep Learning: A learning method based on neural networks capable of recognizing and learning complex patterns.
+
+Similarity Threshold: The value that determines the similarity ratio between the user’s photo and reference photos.
+
+Indoor Map: A symbolic map showing the layout of an indoor space.
+
+Photo Analysis: The process of extracting features from photos and classifying them using image processing techniques.
 
 # 2. System Overview
-This section provides a high-level overview of the Indoor Location Determination system, describing its main features, functionalities, and the overall context within which it operates.
+## 2.1. Product Perspective 
+The project includes a mobile application that analyzes photos taken by users indoors and uses a deep learning model to determine their locations. The application visually represents an indoor map containing the users’ locations. The main features of the application include taking photos, uploading, and viewing results. The application communicates with the server to send photos to the deep learning model and receive results. The server stores the photos in a database and uses them to train new models. 
+
+### 2.1.1. Development Methodology 
+The Agile development methodology will be used. It allows the project to be continuously updated and developed based on user feedback. Each sprint involves delivering a piece of software that meets specific requirements. Each sprint includes stages of requirement analysis, design, coding, testing, and evaluation. After each sprint, the functionality, quality, and usability of the software are evaluated and necessary improvements are made. 
+
+## 2.2. User Features
+The target audience of our project is the general user base that needs indoor location determination. Users can determine their indoor locations using the application. 
+
+To use the application, users must have the following features: 
+
+They must have a mobile device with an Android operating system. 
+
+They must have an internet connection. 
+
+They must give camera permission to the application.
 
 # 3. System Design
 
