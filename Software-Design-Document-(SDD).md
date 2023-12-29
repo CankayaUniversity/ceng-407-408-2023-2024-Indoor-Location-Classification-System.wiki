@@ -81,8 +81,8 @@ This section provides a high-level overview of the Indoor Location Determination
 ***
 
 **Activity Diagram**
+![Ekran görüntüsü 2023-12-29 224452](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/46e5e431-bc0d-4816-9c94-a287f2abafb1)
 
-![Ekran görüntüsü 2023-12-29 221412](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/91e299dc-2854-4c11-a6f3-3159d784d505)
 
 ***
 
