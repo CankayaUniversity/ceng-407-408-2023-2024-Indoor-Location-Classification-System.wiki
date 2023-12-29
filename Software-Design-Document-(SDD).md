@@ -71,11 +71,6 @@ This section provides a high-level overview of the Indoor Location Determination
 
 **DFD Diagram**
 
-![fe4e2c1f-5975-4d98-83c3-ad5092c87c7b](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/d68d6563-9d1e-4b6a-97ed-b6e43c594f91)
-
-![aed1cb6d-59cb-43f0-bc9e-9e724d52cd8f](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/0cd59f3e-1445-42bc-80c8-c4c76b4ddfb3)
-
-![ff2e6397-0003-4622-bc90-71ddf4601a15](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/67781070-ad92-4639-a644-7f1b75bf7e6b)
 
 
 ***
