@@ -85,3 +85,17 @@ Mobile Application User Interface
 
 
 ***
+![Ekran görüntüsü 2023-12-29 221412](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/91e299dc-2854-4c11-a6f3-3159d784d505)
+
+
+![Ekran görüntüsü 2023-12-29 221520](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/39863b5f-b14b-4126-bc12-fdc638ea2780)
+
+![Ekran görüntüsü 2023-12-29 221920](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/819f4938-9395-4124-ad54-ae31465c2075)
+
+![Ekran görüntüsü 2023-12-29 221931](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/f96aa931-7824-4fb8-be1d-1b88389ddcaa)
+
+![ff2e6397-0003-4622-bc90-71ddf4601a15](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/67781070-ad92-4639-a644-7f1b75bf7e6b)
+
+![aed1cb6d-59cb-43f0-bc9e-9e724d52cd8f](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/0cd59f3e-1445-42bc-80c8-c4c76b4ddfb3)
+
+![fe4e2c1f-5975-4d98-83c3-ad5092c87c7b](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/d68d6563-9d1e-4b6a-97ed-b6e43c594f91)
