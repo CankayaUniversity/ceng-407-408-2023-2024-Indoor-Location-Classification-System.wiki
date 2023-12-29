@@ -70,12 +70,15 @@ This section provides a high-level overview of the Indoor Location Determination
 ***
 
 **DFD Diagram**
+![WhatsApp Image 2023-12-29 at 22 54 47](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/05acb249-782e-43ac-a585-aa0b4fbeaf5f)
 
+![WhatsApp Image 2023-12-29 at 22 55 02](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/ea3c13a0-a318-41ee-b4a7-60fa75fddd17)
 
 
 ***
 
 **Activity Diagram**
+
 ![Ekran görüntüsü 2023-12-29 224452](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/46e5e431-bc0d-4816-9c94-a287f2abafb1)
 
 
