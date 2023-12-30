@@ -6,13 +6,15 @@ This document details a mobile application project that aims to determine users�
 
 ## 1.2. Definitions and Acronyms
 
-Deep Learning: A learning method based on neural networks capable of recognizing and learning complex patterns.
+**Deep Learning:** A learning method based on neural networks capable of recognizing and learning complex patterns.
 
-Similarity Threshold: The value that determines the similarity ratio between the user’s photo and reference photos.
+**Similarity Threshold:** The value that determines the similarity ratio between the user’s photo and reference photos.
 
-Indoor Map: A symbolic map showing the layout of an indoor space.
+**Indoor Map:** A symbolic map showing the layout of an indoor space.
 
-Photo Analysis: The process of extracting features from photos and classifying them using image processing techniques.
+**Photo Analysis:** The process of extracting features from photos and classifying them using image processing techniques.
+
+**JSON:** 
 
 # 2. System Overview
 ## 2.1. Product Perspective 
@@ -32,57 +34,55 @@ They must have an internet connection.
 
 They must give camera permission to the application.
 
-# 3. System Design
+**3. System Design**
 
 ## 3.1. Server Layer
 
 ### 3.1.1. Training and Modeling
 
 #### 3.1.1.1. Prepared Dataset
+- **Description:** This component hosts a pre-collected and prepared dataset containing photos obtained from indoor environments. The photos are in jpg/jpeg format with a resolution of 512x512 pixels. These photos are classified to represent different indoor environments.
 
-- **Description:** This component hosts the pre-collected and prepared indoor dataset.
+#### 3.1.1.2. Model Training
+- **Description:** In this component, photos in the dataset are processed with machine learning using python code. The TensorFlow library was used for machine learning. Pre-trained models in this library, `imagenet_v2`, `EfficentNetB0`, `EfficentNetB3`, and `VGG16` were tested. As the `VGG16` model gave the highest accuracy, focus was placed on this library. The "weights" variable of VGG16 settings was set to "imagenet", and the "trainable" variable was set to "False". Thus, by not retraining the pre-trained model, both time and accuracy increase were targeted.
 
-#### 3.1.1.2. Trained Model Output
+#### 3.1.1.3. Trained Model Output
+- **Description:** The prepared dataset, which has been through training and modeling processes, contains the outputs of the trained model. The ".keras" extension file of the trained model contains the architecture and weights of the trained model, while the ".npy" extension file contains the labels and associated features of the classes.
 
-- **Description:** The prepared dataset, which has been through training and modeling processes, stores the outputs of the trained model.
+### 3.1.2. Obtaining Output from Trained Model and Matching with Map
 
-### 3.1.2. Test Application
+#### 3.1.2.1. Sending the Photo to the Trained Model
+- **Description:** The server selects the trained model with the GPS data received and determines the user's location by classifying the incoming indoor photo with the trained model. As a result of this process, a class name is extracted from the trained model.
 
-#### 3.1.2.1. Trained Model
+#### 3.1.2.2. Adding Map and Text Information
+- **Description:** The indoor plan photo and information message that matching the class name coming out of the trained model are selected.
 
-- **Description:** The trained model determines the user's location by classifying the photos received by the server.
-
-#### 3.1.2.2. Map Information
-
-- **Description:** A component containing map information about the user's location.
-
-#### 3.1.3. Server Communication
+### 3.1.3. Server Communication
 
 #### 3.1.3.1. Mobile Application Requests
+- **Description:** The server processes the GPS and photo data in json format coming from the mobile application and sends it to the necessary code file that will get the output from the trained model.
 
-- **Description:** A component that processes requests from the mobile application and sends the results to the mobile application.
+#### 3.1.3.1.1. Sending Map and Message
+- **Description:** The indoor plan photo and message to be sent to the user, determined by the trained model, are sent to the mobile application via the HTTP-based server service. This sending process is done in json format. The map photo is converted to Base64 and added to json.
 
 ## 3.2. Mobile Application Layer
+- **Description:** The mobile application interface will be developed using React Native, Kotlin, or Python.
 
 ### 3.2.1. Photo Processing
 
 #### 3.2.1.1. Photo Capture
-
-- **Description:** The mobile application provides the functionality to take a photo to determine the user's indoor location.
+- **Description:** The mobile application provides photo capture functionality for the user to determine their indoor location. The user can follow the steps specified in the application to take a photo that determines their location.
 
 #### 3.2.1.2. Resizing
-
-- **Description:** A component that resizes the captured photo to the specified resolution and prepares it for sending to the server.
+- **Description:** The captured photo is resized to a resolution of 512x512 pixels for faster transmission to the server.
 
 ### 3.2.2. Server Communication
 
 #### 3.2.2.1. Sending Photo to Server
-
-- **Description:** A communication component that sends the photos taken and resized by the mobile application to the server.
+- **Description:** The mobile application sends the captured and resized photo to the server via the HTTP protocol. This sending process is done in json format. The map photo is converted to Base64 and added to json, then the GPS data is added to determine which model the server will get the result from the trained model.
 
 #### 3.2.2.2. Processing Results from Server
-
-- **Description:** A component that processes the results received from the server and presents the user with their location and map information.
+- **Description:** It processes the results received from the server and presents the user with message and map information.
 
 
 
