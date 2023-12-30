@@ -90,16 +90,22 @@ They must give camera permission to the application.
 ***
 
 **DFD Diagram**
-![WhatsApp Image 2023-12-29 at 22 54 47](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/05acb249-782e-43ac-a585-aa0b4fbeaf5f)
+<br/>
+<img width="1000" alt="Mobile Application" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/a376db46-c0d3-4395-a2f7-070421eaf0a5">
 
-![WhatsApp Image 2023-12-29 at 22 55 02](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/127906663/ea3c13a0-a318-41ee-b4a7-60fa75fddd17)
+
+<br/>
+<img width="1000" alt="Train the Dataset" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
+
 
 
 ***
 
 **Activity Diagram**
+<br/>
+<img width="800" alt="Activity Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/882a8929-8ea0-403c-9f57-e31a70d1f109">
 
-![Ekran görüntüsü 2023-12-29 224452](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/46e5e431-bc0d-4816-9c94-a287f2abafb1)
+
 
 
 This activity diagram models the process of the Indoor Location Classification System. When the user opens the mobile application and presses the photo capture button, the captured photo is resized. After the photo submission is approved, the connection is checked by the server and the conformity of the incoming photo is analysed. If an error is found, the application gives an error message. In the absence of an error, the trained model determines the tag of the photo. If the similarity rate of the tag found is 80% or more, the map image compatible with this tag is determined and sent to the application. The user can observe his/her location in this way. If the similarity rate is below 80%, the application gives an error message. 
@@ -107,8 +113,9 @@ This activity diagram models the process of the Indoor Location Classification S
 ***
 
 **Sequence Diagram**
+<br/>
+<img width="1000" alt="Sequence Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/4ced56c1-2348-4e17-bff6-216b973d7b12">
 
-![Ekran görüntüsü 2023-12-29 221520](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/39863b5f-b14b-4126-bc12-fdc638ea2780)
 
 ***
 
