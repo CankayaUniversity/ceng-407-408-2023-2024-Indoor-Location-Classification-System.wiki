@@ -34,7 +34,7 @@ They must have an internet connection.
 
 They must give camera permission to the application.
 
-**3. System Design**
+# 3. System Design
 
 ## 3.1. Server Layer
 
