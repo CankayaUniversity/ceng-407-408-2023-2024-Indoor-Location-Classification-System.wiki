@@ -24,6 +24,7 @@ This document details a mobile application project that aims to determine usersâ
 
 **DFD:** Data Flow Diagram. A modeling tool that represents the flow of data and processes in a system using simplified symbols to visualize data input, processing, and output.
 
+**Base64:** A coding scheme that allows binary data to be transmitted and stored in environments that only use ASCII characters. It is commonly used in applications like email, HTTP, FTP, etc., which are designed to transmit text and do not have binary compatibility. With Base64 encoding, every 3 bytes of binary data are encoded into 4 text characters, increasing the data size by approximately 33%.
 
 
 
