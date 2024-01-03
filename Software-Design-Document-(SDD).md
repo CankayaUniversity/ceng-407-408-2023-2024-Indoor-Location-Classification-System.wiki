@@ -14,6 +14,18 @@ This document details a mobile application project that aims to determine users�
 
 **Photo Analysis:** The process of extracting features from photos and classifying them using image processing techniques.
 
+**GPS:** Global Positioning System.
+
+**HTTP:** Hypertext Transfer Protocol. A standard protocol used for data transmission between web browsers and servers.
+
+**JSON:** JavaScript Object Notation. A lightweight, text-based data interchange format.
+
+**JPG/JPEG:** Joint Photographic Experts Group. An image standard.
+
+**DFD:** Data Flow Diagram. A modeling tool that represents the flow of data and processes in a system using simplified symbols to visualize data input, processing, and output.
+
+
+
 
 
 # 2. System Overview
@@ -87,7 +99,7 @@ They must give camera permission to the application.
 
 
 
-***
+
 # 4. System Modelling
 
 
@@ -113,7 +125,7 @@ They must give camera permission to the application.
 * This diagram explains the training phase of the dataset. First, the most suitable training model is selected for the dataset. Then, the dataset is created and divided into 80% for training and 20% for testing. If the test score of the trained model is below 90%, the settings are changed and it is retrained and tested. If the score is above 90%, the model is saved.
 
 
-***
+
 
 ### **4.2 Indoor Location Classification System Activity Diagram**
 <br/>
@@ -124,7 +136,9 @@ They must give camera permission to the application.
 
 * This activity diagram models the process of the Indoor Location Classification System. When the user opens the mobile application and presses the photo capture button, the captured photo is resized. After the photo submission is approved, the connection is checked by the server and the conformity of the incoming photo is analysed. If an error is found, the application gives an error message. In the absence of an error, the trained model determines the tag of the photo. If the similarity rate of the tag found is 80% or more, the map image compatible with this tag is determined and sent to the application. The user can observe his/her location in this way. If the similarity rate is below 80%, the application gives an error message. 
 
-***
+
+
+
 
 ### **4.3 Indoor Location Classification System Sequence Diagram**
 <br/>
@@ -136,7 +150,9 @@ They must give camera permission to the application.
 * This diagram explains the flow of data between layers. When the user opens the application and clicks the “Take Photo” button, the mobile application takes a photo and then sends this photo and a few necessary pieces of information to the server. The server sends this incoming photo to the trained model. After the trained model classifies this photo, it sends the class name back to the server layer. The server layer sends the map photo and information message matching this class name to the mobile application. Finally, the mobile application displays this photo and message to the user.
 
 
-***
+
+
+
 
 ### **4.4 Mobile Application User Interface**
 
@@ -144,11 +160,8 @@ They must give camera permission to the application.
 <p align="center">Figure 5 Mobile Application User Interface</p>
 
 
-***
 
 
-
-***
 
 
 
