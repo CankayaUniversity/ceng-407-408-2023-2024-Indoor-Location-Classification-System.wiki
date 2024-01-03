@@ -14,7 +14,7 @@ This document details a mobile application project that aims to determine usersâ
 
 **Photo Analysis:** The process of extracting features from photos and classifying them using image processing techniques.
 
-**JSON:** 
+
 
 # 2. System Overview
 ## 2.1. Product Perspective 
