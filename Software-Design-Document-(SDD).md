@@ -88,9 +88,14 @@ They must give camera permission to the application.
 
 
 ***
+# 4. System Modelling
 
-**DFD Diagram**
+
+### **4.1 DFD Diagram**
 <br/>
+
+
+**4.1.1 Mobile Application DFD Diagram**
 <img width="1000" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 1 Mobile Application DFD Diagram</p>
 
 
@@ -99,9 +104,9 @@ They must give camera permission to the application.
 
 
 
-<br/>
+<br/>**4.1.2 Train The Dataset DFD Diagram**
 <img width="1000" alt="Train the Dataset" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
-<p align="center">Figure 2 DFD Diagram</p>
+<p align="center">Figure 2 Train The Dataset DFD Diagram</p>
 
 
 
@@ -110,7 +115,7 @@ They must give camera permission to the application.
 
 ***
 
-**Activity Diagram**
+### **4.2 Indoor Location Classification System Activity Diagram**
 <br/>
 <img width="800" alt="Activity Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/882a8929-8ea0-403c-9f57-e31a70d1f109">
 <p align="center">Figure 3 Activity Diagram</p>
@@ -121,7 +126,7 @@ They must give camera permission to the application.
 
 ***
 
-**Sequence Diagram**
+### **4.3 Indoor Location Classification System Sequence Diagram**
 <br/>
 <img width="1000" alt="Sequence Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/e54cdf3b-6efc-4968-881f-ec2559ead566">
 <p align="center">Figure 4 Sequence Diagram</p>
@@ -133,7 +138,7 @@ They must give camera permission to the application.
 
 ***
 
-**Mobile Application User Interface**
+### **4.4 Mobile Application User Interface**
 
 ![Ekran görüntüsü 2023-12-29 231308](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/e68c9f4d-d9e4-483a-b888-ae55b51ebbdf)
 <p align="center">Figure 5 Mobile Application User Interface</p>
