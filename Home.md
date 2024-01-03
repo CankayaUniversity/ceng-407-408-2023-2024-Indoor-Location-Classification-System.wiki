@@ -9,10 +9,16 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 | 201811292 | [Süleyman Serdar ERDEMİR](https://github.com/xsserdemir) |
 | 201911042 | [Melih NASLI](https://github.com/melihnasli) |
 
+***
+
 ## [Work Plan](https://docs.google.com/spreadsheets/d/1w89mZFVFI3kF5_BpszBdU2u46QBUegD1G3BTRzr11Mw/edit#gid=0)
 ***
 ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Literature-Review)
 ***
 ## [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Requirement-Specification(SRS))
 
+***
+
 ## [Project Webpage](https://sgrafik06.wixsite.com/indoorlcsystem)
+
+***
