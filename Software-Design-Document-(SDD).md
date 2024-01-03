@@ -91,7 +91,9 @@ They must give camera permission to the application.
 
 **DFD Diagram**
 <br/>
-<img width="1000" alt="Mobile Application" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac">
+<img width="1000" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 1 Mobile Application DFD Diagram</p>
+
+
 
 * This diagram explains the operation scheme of the mobile application. First, the user opens the mobile application and encounters an interface with a “Take Photo” button. When this button is pressed, if camera access permission is granted, the camera opens and a shutter button appears. When the user presses this button, they encounter “Upload Photo” or “Retake Photo” buttons. When the “Upload Photo” button is clicked, the image is resized and sent to the server. If the photo fails to upload to the server, an error message is displayed or if the “Retake Photo” button is clicked, it returns to the photo capture screen. If the photo is successfully uploaded to the server, the server sends this photo to the trained model to get the necessary outputs and sends them back to the mobile application. Finally, the data coming to the mobile application is shown to the user as a map photo and an information text.
 
@@ -99,6 +101,9 @@ They must give camera permission to the application.
 
 <br/>
 <img width="1000" alt="Train the Dataset" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
+<p align="center">Figure 2 DFD Diagram</p>
+
+
 
 * This diagram explains the training phase of the dataset. First, the most suitable training model is selected for the dataset. Then, the dataset is created and divided into 80% for training and 20% for testing. If the test score of the trained model is below 90%, the settings are changed and it is retrained and tested. If the score is above 90%, the model is saved.
 
@@ -108,6 +113,9 @@ They must give camera permission to the application.
 **Activity Diagram**
 <br/>
 <img width="800" alt="Activity Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/882a8929-8ea0-403c-9f57-e31a70d1f109">
+<p align="center">Figure 3 Activity Diagram</p>
+
+
 
 * This activity diagram models the process of the Indoor Location Classification System. When the user opens the mobile application and presses the photo capture button, the captured photo is resized. After the photo submission is approved, the connection is checked by the server and the conformity of the incoming photo is analysed. If an error is found, the application gives an error message. In the absence of an error, the trained model determines the tag of the photo. If the similarity rate of the tag found is 80% or more, the map image compatible with this tag is determined and sent to the application. The user can observe his/her location in this way. If the similarity rate is below 80%, the application gives an error message. 
 
@@ -116,6 +124,7 @@ They must give camera permission to the application.
 **Sequence Diagram**
 <br/>
 <img width="1000" alt="Sequence Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/e54cdf3b-6efc-4968-881f-ec2559ead566">
+<p align="center">Figure 4 Sequence Diagram</p>
 
 
 
@@ -127,6 +136,7 @@ They must give camera permission to the application.
 **Mobile Application User Interface**
 
 ![Ekran görüntüsü 2023-12-29 231308](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/e68c9f4d-d9e4-483a-b888-ae55b51ebbdf)
+<p align="center">Figure 5 Mobile Application User Interface</p>
 
 
 ***
