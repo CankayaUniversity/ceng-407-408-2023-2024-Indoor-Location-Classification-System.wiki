@@ -19,6 +19,10 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 
 ***
 
+## [Software Design Document(SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Design-Document-(SDD))
+
+***
+
 ## [Project Webpage](https://sgrafik06.wixsite.com/indoorlcsystem)
 
 ***
