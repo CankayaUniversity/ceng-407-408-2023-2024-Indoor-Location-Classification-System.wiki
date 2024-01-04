@@ -57,7 +57,7 @@ They must give camera permission to the application.
 - **Description:** This component hosts a pre-collected and prepared dataset containing photos obtained from indoor environments. The photos are in jpg/jpeg format with a resolution of 512x512 pixels. These photos are classified to represent different indoor environments.
 
 #### 3.1.1.2. Model Training
-- **Description:** In this component, photos in the dataset are processed with machine learning using python code. The TensorFlow library was used for machine learning. Pre-trained models in this library, `imagenet_v2`, `EfficentNetB0`, `EfficentNetB3`, and `VGG16` were tested. As the `VGG16` model gave the highest accuracy, focus was placed on this library. The "weights" variable of VGG16 settings was set to "imagenet", and the "trainable" variable was set to "False". Thus, by not retraining the pre-trained model, both time and accuracy increase were targeted.
+- **Description:** In this component, photos in the dataset are being processed with machine learning using Python code. The TensorFlow library is being utilized for machine learning. Pre-trained models such as imagenet_v2, EfficientNetB0, EfficientNetB3, and VGG16 are being tested. Since the VGG16 model has demonstrated the highest accuracy, the focus is placed on this particular library. The "weights" variable of VGG16 settings is being configured as "imagenet," and the "trainable" variable is set to "False." Consequently, by avoiding the retraining of the pre-trained model, the aim is to achieve both time efficiency and increased accuracy.
 
 #### 3.1.1.3. Trained Model Output
 - **Description:** The prepared dataset, which has been through training and modeling processes, contains the outputs of the trained model. The ".keras" extension file of the trained model contains the architecture and weights of the trained model, while the ".npy" extension file contains the labels and associated features of the classes.
@@ -79,7 +79,7 @@ They must give camera permission to the application.
 - **Description:** The indoor plan photo and message to be sent to the user, determined by the trained model, are sent to the mobile application via the HTTP-based server service. This sending process is done in json format. The map photo is converted to Base64 and added to json.
 
 ## 3.2. Mobile Application Layer
-- **Description:** The mobile application interface will be developed using React Native, Kotlin, or Python.
+- **Description:** We intend to use React Native, Kotlin or Python for the Mobile Application Layer. Because applications that utilise technologies such as React Native, Kotlin or Python provide efficient communication with the server, allowing real-time data updates and seamless interactions. React Native stands out in cross-platform compatibility by providing a consistent experience on Android. Kotlin and Python improve the reliability and performance of server connections with their robust frameworks. Apps prioritise responsive communication, minimising latency and ensuring timely data retrieval. Overall, the favourable characteristics of the Mobile Application Layer in establishing and maintaining connections to the server contribute significantly to the overall efficiency and reliability of mobile applications.
 
 ### 3.2.1. Photo Processing
 
@@ -109,7 +109,7 @@ They must give camera permission to the application.
 
 
 **4.1.1 Mobile Application DFD Diagram**
-<img width="1000" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 1 Mobile Application DFD Diagram</p>
+<img width="1500" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 1 Mobile Application DFD Diagram</p>
 
 
 
@@ -118,7 +118,7 @@ They must give camera permission to the application.
 
 
 <br/>**4.1.2 Train The Dataset DFD Diagram**
-<img width="1000" alt="Train the Dataset" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
+<img width="1500" alt="Train the Dataset"  src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
 <p align="center">Figure 2 Train The Dataset DFD Diagram</p>
 
 
@@ -159,6 +159,8 @@ They must give camera permission to the application.
 
 ![Ekran görüntüsü 2023-12-29 231308](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/e68c9f4d-d9e4-483a-b888-ae55b51ebbdf)
 <p align="center">Figure 5 Mobile Application User Interface</p>
+
+* As it can be seen in this Figure 5, we designed the mobile interface to have 4 pages. The home page page, which is our first page, is the page that will be displayed when the user first logs in. When the Where I Am? button is clicked, the photo taken will go to the Take Photo Page, then if the photo taken from the Send Photo Page, which is our 3rd page, is approved, the photo will be sent to the Server and after it is analysed, a map and text will appear on the Show Map Page page, which is our 4th page, showing where you are as a result of the analysis.
 
 
 
