@@ -26,7 +26,9 @@ This document details a mobile application project that aims to determine users�
 
 **Base64:** A coding scheme that allows binary data to be transmitted and stored in environments that only use ASCII characters. It is commonly used in applications like email, HTTP, FTP, etc., which are designed to transmit text and do not have binary compatibility. With Base64 encoding, every 3 bytes of binary data are encoded into 4 text characters, increasing the data size by approximately 33%.
 
+A sample of JSON format and a photo encoded by Base64 format (a text is encoded here, a real photo will be much longer).
 
+![Ekran görüntüsü 2024-01-04 210556](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/c635d227-853b-4197-b0f3-3f83643075a9)
 
 
 # 2. System Overview
