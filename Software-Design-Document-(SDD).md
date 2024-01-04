@@ -14,17 +14,18 @@ This document details a mobile application project that aims to determine usersâ
 
 **Photo Analysis:** The process of extracting features from photos and classifying them using image processing techniques.
 
-**GPS:** Global Positioning System.
-
 **HTTP:** Hypertext Transfer Protocol. A standard protocol used for data transmission between web browsers and servers.
-
-**JSON:** JavaScript Object Notation. A lightweight, text-based data interchange format.
 
 **JPG/JPEG:** Joint Photographic Experts Group. An image standard.
 
 **DFD:** Data Flow Diagram. A modeling tool that represents the flow of data and processes in a system using simplified symbols to visualize data input, processing, and output.
 
+**GPS:** Global Positioning System.
+
 **Base64:** A coding scheme that allows binary data to be transmitted and stored in environments that only use ASCII characters. It is commonly used in applications like email, HTTP, FTP, etc., which are designed to transmit text and do not have binary compatibility. With Base64 encoding, every 3 bytes of binary data are encoded into 4 text characters, increasing the data size by approximately 33%.
+
+**JSON:** JavaScript Object Notation. A lightweight, text-based data interchange format.
+
 
 A sample of JSON format and a photo encoded by Base64 format (a text is encoded here, a real photo will be much longer).
 
