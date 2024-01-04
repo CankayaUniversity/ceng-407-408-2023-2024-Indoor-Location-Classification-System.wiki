@@ -31,6 +31,8 @@ A sample of JSON format and a photo encoded by Base64 format (a text is encoded 
 
 ![Ekran görüntüsü 2024-01-04 210556](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/c635d227-853b-4197-b0f3-3f83643075a9)
 
+<p align="center">Figure 1 JSON and Base64 format sample</p>
+
 
 # 2. System Overview
 ## 2.1. Product Perspective 
@@ -112,7 +114,7 @@ They must give camera permission to the application.
 
 
 **4.1.1 Mobile Application DFD Diagram**
-<img width="1500" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 1 Mobile Application DFD Diagram</p>
+<img width="1500" alt="Mobile Application" align="center" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/3a4e71e2-8885-4c70-a31d-e1b16d5fc0ac"><p align="center">Figure 2 Mobile Application DFD Diagram</p>
 
 
 
@@ -122,7 +124,7 @@ They must give camera permission to the application.
 
 <br/>**4.1.2 Train The Dataset DFD Diagram**
 <img width="1500" alt="Train the Dataset"  src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/bd0b54e7-14e8-4d65-8e79-36b30ff3ee3e">
-<p align="center">Figure 2 Train The Dataset DFD Diagram</p>
+<p align="center">Figure 3 Train The Dataset DFD Diagram</p>
 
 
 
@@ -134,7 +136,7 @@ They must give camera permission to the application.
 ### **4.2 Indoor Location Classification System Activity Diagram**
 <br/>
 <img width="800" alt="Activity Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/882a8929-8ea0-403c-9f57-e31a70d1f109">
-<p align="center">Figure 3 Activity Diagram</p>
+<p align="center">Figure 4 Activity Diagram</p>
 
 
 
@@ -147,7 +149,7 @@ They must give camera permission to the application.
 ### **4.3 Indoor Location Classification System Sequence Diagram**
 <br/>
 <img width="1000" alt="Sequence Diagram" src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/123945363/e54cdf3b-6efc-4968-881f-ec2559ead566">
-<p align="center">Figure 4 Sequence Diagram</p>
+<p align="center">Figure 5 Sequence Diagram</p>
 
 
 
@@ -161,7 +163,7 @@ They must give camera permission to the application.
 ### **4.4 Mobile Application User Interface**
 
 ![Ekran görüntüsü 2023-12-29 231308](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/assets/147264568/e68c9f4d-d9e4-483a-b888-ae55b51ebbdf)
-<p align="center">Figure 5 Mobile Application User Interface</p>
+<p align="center">Figure 6 Mobile Application User Interface</p>
 
 * As it can be seen in this Figure 5, we designed the mobile interface to have 4 pages. The home page page, which is our first page, is the page that will be displayed when the user first logs in. When the Where I Am? button is clicked, the photo taken will go to the Take Photo Page, then if the photo taken from the Send Photo Page, which is our 3rd page, is approved, the photo will be sent to the Server and after it is analysed, a map and text will appear on the Show Map Page page, which is our 4th page, showing where you are as a result of the analysis.
 
