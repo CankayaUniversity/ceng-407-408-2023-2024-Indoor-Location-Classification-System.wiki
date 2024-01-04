@@ -26,6 +26,7 @@ This document details a mobile application project that aims to determine usersâ
 
 **JSON:** JavaScript Object Notation. A lightweight, text-based data interchange format.
 
+<br/>
 
 A sample of JSON format and a photo encoded by Base64 format (a text is encoded here, a real photo will be much longer).
 
