@@ -26,3 +26,5 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 ## [Project Webpage](https://sgrafik06.wixsite.com/indoorlcsystem)
 
 ***
+
+## [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Project-Report)
