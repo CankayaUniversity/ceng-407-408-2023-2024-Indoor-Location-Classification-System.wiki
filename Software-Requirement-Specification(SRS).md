@@ -23,7 +23,6 @@ The limitations, assumptions, and dependencies of our project are as follows:
 
 • Users must grant camera permission for the application to work.
 
-• User registration and login are mandatory for using the application.
 
 The scope of our project is to assist users in determining their locations indoors, providing them with a better experience. This facilitates time and energy savings, comfortable navigation in spaces, and exploration of new places. Our project offers an innovative and creative solution in the field of indoor navigation.
 
