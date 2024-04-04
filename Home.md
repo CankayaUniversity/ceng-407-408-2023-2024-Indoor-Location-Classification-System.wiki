@@ -34,3 +34,5 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 ***
 
 ## [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Test-Plan)
+
+***
