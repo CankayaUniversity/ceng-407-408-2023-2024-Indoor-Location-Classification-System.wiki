@@ -20,7 +20,7 @@ The application visually represents an indoor map containing the users' location
 |:---:|:---:|
 |SRS|Software Requirement Specification|
 |SDD|Software Design Document|
-|GUI|Graphical User Interface|
+|UI|User Interface|
 |TM|Trained Model|
 |TP|Test Photo|
 |DS|Data Set|
@@ -29,8 +29,17 @@ The application visually represents an indoor map containing the users' location
 ***
 
 # 2. Features To Be Tested
-### 
+### UI
+Taking photos with various devices and testing the application across various devices while looking for potential UI bugs.
 
+### TM and TP
+A few things need to be tested, like how accurately dark, distorted, and blurry photos are.
+
+### MA
+Increasing the speed at which data is received by the microservice and trying to accelerate the result.
+
+### DS
+Trying to improve accuracy on the data set by applying various photo processing techniques.
 
 ***
 
