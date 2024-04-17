@@ -48,6 +48,23 @@ Trying to improve accuracy on the data set by applying various photo processing 
 ***
 
 # 4. Item Pass/Fail Criteria
+### Photo Analysis
+
+Pass Criteria: The application should successfully analyze photos taken by users indoors and accurately determine the location where the photo was taken.
+
+Fail Criteria: If the application produces incorrect or misleading results during photo analysis, this criterion will fail.
+
+### Server Communication
+
+Pass Criteria: The application should be able to seamlessly send photos to the server and retrieve results from the deep learning model.
+
+Fail Criteria: If there are interruptions or delays in communication with the server, this criterion will fail.
+
+### Model Training
+
+Pass Criteria: The server should be able to securely store the uploaded photos and utilize them for training new deep learning models.
+
+Fail Criteria: If the photos get lost on the server, there are access issues, or failures occur during the training of new models, this criterion will fail.
 
 ## 4.1 Exit Criteria
 
