@@ -175,3 +175,213 @@ Test the application's ability to improve accuracy on the data set by applying v
 ***
 
 # 7. Detailed Test Cases
+
+### 7.1 UI Interactions of the Application
+
+#### 7.1.1 Where I am Button (UI.WIA)
+
+| TC_ID   | UI.WIA.01 |
+|---------|-----------|
+| Purpose | Verify the transition from Home Page to photo capture page via "Where I am" button. |
+| Requirements | User must be logged in. |
+| Priority | Medium |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | Login into application test cases should pass. |
+| Setup | Application must be provided. |
+|Procedure | 1. Launch the application and log in successfully.|
+|  |2. Navigate to the Home Page.|
+|  |3. Click on the "Where I am" button.|
+|  |4. Observe the transition to the photo capture page.|
+|Expected Result|  The application should smoothly transition from the Home Page to the photo capture page upon clicking the "Where I am" button.|
+|Cleanup:|Close the application.|
+
+#### 7.1.2 Take Photo Button (UI.TP)
+
+| TC_ID   | UI.TP.01 |
+|---------|-----------|
+| Purpose | Verify the functionality of the "Take Photo" button. |
+| Requirements | User must be on the photo capture page. |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | None |
+| Setup | User must have access to a device with a camera. |
+| Procedure | 1. Navigate to the photo capture page.|
+|  |2. Click on the "Take Photo" button.|
+|  |3. Capture a photo using the device's camera.|
+|Expected Result|  After clicking the button, the device's camera should activate, allowing the user to capture a photo.|
+|Cleanup:|None.|
+
+#### 7.1.3 Gallery Button (UI.GB)
+
+| TC_ID   | UI.GB.01 |
+|---------|-----------|
+| Purpose | Verify the functionality of the "Gallery" button. |
+| Requirements | User must be on the photo capture page. |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | None |
+| Setup | User must have access to a device with a photo gallery. |
+| Procedure | 1. Navigate to the photo capture page.|
+|  |2. Click on the "Gallery" button.|
+|  |3. Select a photo from the device's gallery.|
+|Expected Result|  After clicking the button, the user should be able to select a photo from the device's gallery.|
+|Cleanup:|None.|
+
+#### 7.1.4 Retake Photo Button (UI.RP)
+
+| TC_ID   | UI.RP.01 |
+|---------|-----------|
+| Purpose | Verify the functionality of the "Retake Photo" button. |
+| Requirements | User must be on the photo capture page. |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | A photo must have been captured previously. |
+| Setup | User must have captured a photo. |
+| Procedure | 1. Navigate to the photo capture page.|
+|  |2. Click on the "Retake Photo" button.|
+|Expected Result|  After clicking the button, the device's camera should activate, allowing the user to capture a new photo.|
+|Cleanup:|None.|
+
+#### 7.1.5 Find Where I am Button (UI.FWIA)
+
+| TC_ID   | UI.FWIA.01 |
+|---------|-----------|
+| Purpose | Verify the functionality of the "Find Where I am" button. |
+| Requirements | User must be on the Send Photo Page. |
+| Priority | High |
+| Estimated Time Needed | 3 Minutes |
+| Dependency | A photo must have been captured and sent. |
+| Setup | User must have captured and sent a photo. |
+| Procedure | 1. Navigate to the Send Photo Page.|
+|  |2. Click on the "Find Where I am" button.|
+|Expected Result|  After clicking the button, the system should send the captured photo to the model via microservice to determine its location. The result should be displayed on the page.|
+|Cleanup:|None.|
+
+#### 7.1.6 Take New Photo Button (UI.TNP)
+
+| TC_ID   | UI.TNP.01 |
+|---------|-----------|
+| Purpose | Verify the functionality of the "Take New Photo" button. |
+| Requirements | User must be on the Show Map Page. |
+| Priority | High |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | None |
+| Setup | User must be on the Show Map Page. |
+| Procedure | 1. Navigate to the Show Map Page.|
+|  |2. Click on the "Take New Photo" button.|
+|Expected Result|  After clicking the button, the device's camera should activate, allowing the user to capture a new photo.|
+|Cleanup:|None.|
+
+### 7.2 Test Model(TM) and Test Photo(TP) Validation
+
+#### 7.2.1 Dark Photo Accuracy (TM.DP)
+
+| TC_ID   | TM.DP.01 |
+|---------|-----------|
+| Purpose | Test the accuracy of the model when analyzing dark photos. |
+| Requirements | Dark photos must be provided for testing. |
+| Priority | High |
+| Estimated Time Needed | 10 Minutes |
+| Dependency | None |
+| Setup | Dark photos must be prepared for testing. |
+| Procedure | 1. Provide dark photos to the model.|
+|  |2. Analyze the results provided by the model.|
+|Expected Result|  The model should accurately analyze and provide results for dark photos.|
+|Cleanup:|None.|
+
+#### 7.2.2 Distorted Photo Accuracy (TM.DsP)
+
+| TC_ID   | TM.DsP.01 |
+|---------|-----------|
+| Purpose | Test the accuracy of the model when analyzing distorted photos. |
+| Requirements | Distorted photos must be provided for testing. |
+| Priority | High |
+| Estimated Time Needed | 10 Minutes |
+| Dependency | None |
+| Setup | Distorted photos must be prepared for testing. |
+| Procedure | 1. Provide distorted photos to the model.|
+|  |2. Analyze the results provided by the model.|
+|Expected Result|  The model should accurately analyze and provide results for distorted photos.|
+|Cleanup:|None.|
+
+#### 7.2.3 Blurry Photo Accuracy (TM.BP)
+
+| TC_ID   | TM.BP.01 |
+|---------|-----------|
+| Purpose | Test the accuracy of the model when analyzing blurry photos. |
+| Requirements | Blurry photos must be provided for testing. |
+| Priority | High |
+| Estimated Time Needed | 10 Minutes |
+| Dependency | None |
+| Setup | Blurry photos must be prepared for testing. |
+| Procedure | 1. Provide blurry photos to the model.|
+|  |2. Analyze the results provided by the model.|
+|Expected Result|  The model should accurately analyze and provide results for blurry photos.|
+|Cleanup:|None.|
+
+#### 7.2.4 Photo Integrity (TP.PI)
+
+| TC_ID   | TP.PI.01 |
+|---------|-----------|
+| Purpose | Ensure the model's ability to handle and validate different photo qualities before processing. |
+| Requirements | Photos with varying qualities must be provided for testing. |
+| Priority | High |
+| Estimated Time Needed | 15 Minutes |
+| Dependency | None |
+| Setup | Photos with varying qualities must be prepared for testing. |
+| Procedure | 1. Provide photos with different qualities to the model.|
+|  |2. Verify the model's ability to handle and validate the photos before processing.|
+|Expected Result|  The model should appropriately handle and validate photos with different qualities before processing them.|
+|Cleanup:|None.|
+
+### 7.3 Mobile Application (MA)
+
+#### 7.3.1 Microservice Data Reception Speed (MA.DRS)
+
+| TC_ID   | MA.DRS.01 |
+|---------|-----------|
+| Purpose | Test the speed at which data is received by the microservice from the mobile application. |
+| Requirements | Mobile application and microservice must be set up and connected. |
+| Priority | High |
+| Estimated Time Needed | 15 Minutes |
+| Dependency | None |
+| Setup | Ensure the mobile application is sending data to the microservice. |
+| Procedure | 1. Send data from the mobile application to the microservice.|
+|  |2. Measure the time taken for the microservice to receive the data.|
+|Expected Result|  The microservice should receive the data from the mobile application within an acceptable time frame.|
+|Cleanup:|None.|
+
+#### 7.3.2 Result Acceleration (MA.RA)
+
+| TC_ID   | MA.RA.01 |
+|---------|-----------|
+| Purpose | Try to accelerate the result processing time by optimizing the communication between the mobile application and the microservice. |
+| Requirements | Mobile application and microservice must be set up and connected. |
+| Priority | High |
+| Estimated Time Needed | 30 Minutes |
+| Dependency | None |
+| Setup | Ensure the mobile application is configured to communicate with the microservice. |
+| Procedure | 1. Identify areas for optimization in the communication process between the mobile application and the microservice.|
+|  |2. Implement optimization techniques such as reducing network latency or compressing data.|
+|  |3. Test the result processing time after optimization.|
+|Expected Result|  The result processing time should be reduced compared to the initial setup, indicating successful acceleration.|
+|Cleanup:|None.|
+
+### 7.4 Data Set (DS)
+
+#### 7.4.1 Photo Processing Techniques (DS.PPT)
+
+| TC_ID   | DS.PPT.01 |
+|---------|-----------|
+| Purpose | Test the application's ability to improve accuracy on the data set by applying various photo processing techniques. |
+| Requirements | Dataset with photos, photo processing techniques. |
+| Priority | High |
+| Estimated Time Needed | Variable |
+| Dependency | Dataset with photos, access to photo processing techniques. |
+| Setup | Ensure the dataset with photos and required photo processing techniques are available. |
+| Procedure | 1. Select a subset of photos from the dataset for testing.|
+|  |2. Apply various photo processing techniques such as sharpening, noise reduction, and contrast adjustment to the selected photos.|
+|  |3. Analyze the accuracy of the application's results before and after applying the processing techniques.|
+|Expected Result|  The application should demonstrate an improvement in accuracy on the selected subset of photos after applying the photo processing techniques.|
+|Cleanup:|None.|
+
