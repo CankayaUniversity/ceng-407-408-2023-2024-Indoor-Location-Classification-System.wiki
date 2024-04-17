@@ -68,9 +68,15 @@ Fail Criteria: If the photos get lost on the server, there are access issues, or
 
 ## 4.1 Exit Criteria
 
+* 100% of the test cases executed.
+* 90% of the test cases passed.
+
 ***
 
 # 5. References
+[1] CENG408_Group2_SRS, December 12, 2023. Available: [https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Requirement-Specification(SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Requirement-Specification(SRS))
+
+[2] CENG408_Group2_SDD, December 31, 2023. Available: [https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Design-Document-(SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Software-Design-Document-(SDD))
 
 ***
 
