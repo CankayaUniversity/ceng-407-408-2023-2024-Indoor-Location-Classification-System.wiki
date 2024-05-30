@@ -185,7 +185,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the transition from Home Page to photo capture page via "Where I am" button. |
 | Requirements | User must be logged in. |
 | Priority | Medium |
-| Estimated Time Needed | 3 Minutes |
+| Estimated Time Needed | 10 Seconds |
 | Dependency | Login into application test cases should pass. |
 | Setup | Application must be provided. |
 |Procedure | 1. Launch the application and log in successfully.|
@@ -202,7 +202,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the functionality of the "Take Photo" button. |
 | Requirements | User must be on the photo capture page. |
 | Priority | High |
-| Estimated Time Needed | 2 Minutes |
+| Estimated Time Needed | 30 Seconds |
 | Dependency | None |
 | Setup | User must have access to a device with a camera. |
 | Procedure | 1. Navigate to the photo capture page.|
@@ -218,7 +218,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the functionality of the "Gallery" button. |
 | Requirements | User must be on the photo capture page. |
 | Priority | High |
-| Estimated Time Needed | 2 Minutes |
+| Estimated Time Needed | 30 Seconds |
 | Dependency | None |
 | Setup | User must have access to a device with a photo gallery. |
 | Procedure | 1. Navigate to the photo capture page.|
@@ -234,7 +234,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the functionality of the "Retake Photo" button. |
 | Requirements | User must be on the photo capture page. |
 | Priority | High |
-| Estimated Time Needed | 2 Minutes |
+| Estimated Time Needed | 10 Seconds |
 | Dependency | A photo must have been captured previously. |
 | Setup | User must have captured a photo. |
 | Procedure | 1. Navigate to the photo capture page.|
@@ -249,7 +249,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the functionality of the "Find Where I am" button. |
 | Requirements | User must be on the Send Photo Page. |
 | Priority | High |
-| Estimated Time Needed | 3 Minutes |
+| Estimated Time Needed | 30 Seconds |
 | Dependency | A photo must have been captured and sent. |
 | Setup | User must have captured and sent a photo. |
 | Procedure | 1. Navigate to the Send Photo Page.|
@@ -264,7 +264,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Verify the functionality of the "Take New Photo" button. |
 | Requirements | User must be on the Show Map Page. |
 | Priority | High |
-| Estimated Time Needed | 2 Minutes |
+| Estimated Time Needed | 10 Seconds |
 | Dependency | None |
 | Setup | User must be on the Show Map Page. |
 | Procedure | 1. Navigate to the Show Map Page.|
@@ -281,7 +281,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Test the accuracy of the model when analyzing dark photos. |
 | Requirements | Dark photos must be provided for testing. |
 | Priority | High |
-| Estimated Time Needed | 10 Minutes |
+| Estimated Time Needed | 1 Minute |
 | Dependency | None |
 | Setup | Dark photos must be prepared for testing. |
 | Procedure | 1. Provide dark photos to the model.|
@@ -296,7 +296,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Test the accuracy of the model when analyzing distorted photos. |
 | Requirements | Distorted photos must be provided for testing. |
 | Priority | High |
-| Estimated Time Needed | 10 Minutes |
+| Estimated Time Needed | 1 Minute |
 | Dependency | None |
 | Setup | Distorted photos must be prepared for testing. |
 | Procedure | 1. Provide distorted photos to the model.|
@@ -311,7 +311,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Test the accuracy of the model when analyzing blurry photos. |
 | Requirements | Blurry photos must be provided for testing. |
 | Priority | High |
-| Estimated Time Needed | 10 Minutes |
+| Estimated Time Needed | 1 Minute |
 | Dependency | None |
 | Setup | Blurry photos must be prepared for testing. |
 | Procedure | 1. Provide blurry photos to the model.|
@@ -326,7 +326,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Ensure the model's ability to handle and validate different photo qualities before processing. |
 | Requirements | Photos with varying qualities must be provided for testing. |
 | Priority | High |
-| Estimated Time Needed | 15 Minutes |
+| Estimated Time Needed | 1 Minute |
 | Dependency | None |
 | Setup | Photos with varying qualities must be prepared for testing. |
 | Procedure | 1. Provide photos with different qualities to the model.|
@@ -343,7 +343,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Test the speed at which data is received by the microservice from the mobile application. |
 | Requirements | Mobile application and microservice must be set up and connected. |
 | Priority | High |
-| Estimated Time Needed | 15 Minutes |
+| Estimated Time Needed | 10 Seconds |
 | Dependency | None |
 | Setup | Ensure the mobile application is sending data to the microservice. |
 | Procedure | 1. Send data from the mobile application to the microservice.|
@@ -358,7 +358,7 @@ Test the application's ability to improve accuracy on the data set by applying v
 | Purpose | Try to accelerate the result processing time by optimizing the communication between the mobile application and the microservice. |
 | Requirements | Mobile application and microservice must be set up and connected. |
 | Priority | High |
-| Estimated Time Needed | 30 Minutes |
+| Estimated Time Needed | 10 Seconds |
 | Dependency | None |
 | Setup | Ensure the mobile application is configured to communicate with the microservice. |
 | Procedure | 1. Identify areas for optimization in the communication process between the mobile application and the microservice.|
