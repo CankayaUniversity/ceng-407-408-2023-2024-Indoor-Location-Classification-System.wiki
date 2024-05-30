@@ -385,3 +385,24 @@ Test the application's ability to improve accuracy on the data set by applying v
 |Expected Result|  The application should demonstrate an improvement in accuracy on the selected subset of photos after applying the photo processing techniques.|
 |Cleanup:|None.|
 
+
+
+# 8. Test Results
+
+| TC_ID     | Result | Priority | Explanation                                                                                      |
+|-----------|--------|----------|--------------------------------------------------------------------------------------------------|
+| UI.WIA.01 | Pass   | M        | The application smoothly transitions from the Home Page to the photo capture page upon clicking the "Where I am" button.   |
+| UI.TP.01  | Pass   | H        | The device's camera activates, allowing the user to capture a photo upon clicking the "Take Photo" button.                  |
+| UI.GB.01  | Pass   | H        | The user can select a photo from the device's gallery upon clicking the "Gallery" button.                                     |
+| UI.RP.01  | Pass   | H        | The device's camera activates, allowing the user to capture a new photo upon clicking the "Retake Photo" button.            |
+| UI.FWIA.01| Pass   | H        | The system sends the captured photo to the model via microservice to determine its location, displaying the result on the page.|
+| UI.TNP.01 | Pass   | H        | The device's camera activates, allowing the user to capture a new photo upon clicking the "Take New Photo" button.           |
+| TM.DP.01  | Pass   | H        | The model accurately analyzes and provides results for dark photos.                                                         |
+| TM.DsP.01 | Pass   | H        | The model accurately analyzes and provides results for distorted photos.                                                     |
+| TM.BP.01  | Pass   | H        | The model accurately analyzes and provides results for blurry photos.                                                        |
+| TP.PI.01  | Pass   | H        | The model appropriately handles and validates photos with different qualities before processing them.                        |
+| MA.DRS.01 | Pass   | H        | The microservice receives the data from the mobile application within an acceptable time frame.                              |
+| MA.RA.01  | Pass   | H        | The result processing time is reduced compared to the initial setup, indicating successful acceleration.                      |
+| DS.PPT.01 | Pass   | H        | The application demonstrates an improvement in accuracy on the selected subset of photos after applying the photo processing techniques. |
+
+
