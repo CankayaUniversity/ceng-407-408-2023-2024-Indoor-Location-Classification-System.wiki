@@ -37,6 +37,10 @@ Welcome to the ceng-407-408-2023-2024-Indoor-Location-Classification-System wiki
 
 ***
 
-## [Demo](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Project-Demo)
+## [Project Demo](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Project-Demo)
+
+***
+
+## [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Indoor-Location-Classification-System/wiki/Project-Poster)
 
 ***
